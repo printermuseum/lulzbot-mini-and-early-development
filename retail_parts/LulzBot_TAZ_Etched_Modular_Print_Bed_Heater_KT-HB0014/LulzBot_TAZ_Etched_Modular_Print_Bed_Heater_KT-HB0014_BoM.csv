@@ -1,0 +1,11 @@
+,,,,,,,,,,,,,
+BoM Name,Level,Product Reference,Product Name,Quantity,Unit of Measure,BoM Reference,Manufacturer,Manufacturer Ref.,Distributor,Distributor Ref.,Distr. UOM,Price per Unit,Price per BoM Qty
+LulzBot TAZ Etched Modular Print Bed Heater,,,,1,PCE,,,,,,,,
+,> ,AS-HB0006,"[AS-HB0006] TAZ Etched Modular Print Bed Heater, no felt",1,PCE,,,,TEMPCO ELECTRIC HEATER CORP,SHS80989,PCE,55.10 USD/PCE,55.10 USD
+,> ,DC-LB0181,[DC-LB0181] LulzBot TAZ Modular Etched Print Bed Heater Label,1,PCE,,,,Sticker Giant,,PCE,0.39 USD/PCE,0.39 USD
+,> ,EL-MS0073,"[EL-MS0073] Tubing Corrugated Loom .25"", Black, 3200' Box",6,cm,,,88-00011,Electronics Distributors Corp.,88-00011,"ft, 200",0.00 USD/mm,0.01 USD
+,> ,HD-MS0058,"[HD-MS0058] Wire Tie, 8"" Black, pk 1000",1,PCE,,,APU-08-18-0-M,Electronics Distributors Corp.,17-01125,"pkg, 1000",0.02 USD/PCE,0.02 USD
+,> ,SH-BX0075,[SH-BX0075] TAZ Heat Bed: 14-3/4 x 14-3/4 x 1/2 44 ECT B Brown Die Cut One Piece Folder,1,PCE,,,,"Preferred Packaging Products, Inc. ",2469A,PCE,0.81 USD/PCE,0.81 USD
+,> ,SH-PA0048,[SH-PA0048] TAZ Heat Bed: 18 x 18 Die Cut Pad (insert),1,PCE,,,,"Preferred Packaging Products, Inc. ",2469B,PCE,0.82 USD/PCE,0.82 USD
+,> ,DC-MS0060,[DC-MS0060] CONGRATULATIONS!- Accessory Instruction Card,1,PCE,,,,Coren Printing Inc.,,PCE,0.10 USD/PCE,0.10 USD
+,,,,,,,,,,,,Total BoM Price:,57.26 USD

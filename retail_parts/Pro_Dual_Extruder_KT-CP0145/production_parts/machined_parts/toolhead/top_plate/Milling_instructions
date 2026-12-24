@@ -1,0 +1,21 @@
+Stock Min Size: 59.052 x 37.482 x 7.731
+
+Tools Needed:
+T1 1/2 in end mill
+T7 1/8 in end mill
+T10 2.35mm drill
+T11 3mm drill
+
+Face
+
+Run top_plate_path1_profile_and_holes.nc
+
+Face bottom so part is 6.731mm thick
+
+Flip so front face is facing up with wing on left
+
+Run top_plate_path2_front_holes_WL.nc
+
+Flip so back face is facing up with wing on left
+
+Run top_plate_path3_back_holes_WL.nc
