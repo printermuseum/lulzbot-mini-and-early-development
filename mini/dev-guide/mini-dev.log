@@ -1,0 +1,2666 @@
+This is XeTeX, Version 3.14159265-2.6-0.99992 (TeX Live 2015/dev/Debian) (preloaded format=xelatex 2014.11.18)  26 NOV 2014 10:25
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**mini-dev.tex
+(./mini-dev.tex
+LaTeX2e <2014/05/01>
+Babel <3.9l> and hyphenation patterns for 4 languages loaded.
+(/usr/share/texlive/texmf-dist/tex/latex/memoir/memoir.cls
+Document Class: memoir 2013/05/30 v3.7b configurable book, report, article docu
+ment class
+\onelineskip=\skip41
+\lxvchars=\skip42
+\xlvchars=\skip43
+\@memcnta=\count80
+\c@@memmarkcntra=\count81
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ifpdf.sty
+Package: ifpdf 2011/01/30 v2.3 Provides the ifpdf switch (HO)
+Package ifpdf Info: pdfTeX in PDF mode is not detected.
+)
+Class memoir Info: An `ifetex' package is being emulated on input line 265.
+
+(/usr/share/texlive/texmf-dist/tex/generic/ifxetex/ifxetex.sty
+Package: ifxetex 2010/09/12 v0.6 Provides ifxetex conditional
+)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ifluatex.sty
+Package: ifluatex 2010/03/01 v1.3 Provides the ifluatex switch (HO)
+Package ifluatex Info: LuaTeX not detected.
+)
+\stockheight=\skip44
+\stockwidth=\skip45
+\trimtop=\skip46
+\trimedge=\skip47
+
+(/usr/share/texlive/texmf-dist/tex/latex/etex-pkg/etex.sty
+Package: etex 1998/03/26 v2.0 eTeX basic definition package (PEB)
+\et@xins=\count82
+)
+(/usr/share/texlive/texmf-dist/tex/latex/memoir/mem12.clo
+File: mem12.clo 2010/10/19 v0.4b memoir class 12pt size option
+)
+\binding=\skip48
+\spinemargin=\skip49
+\foremargin=\skip50
+\uppermargin=\skip51
+\lowermargin=\skip52
+\headdrop=\skip53
+\normalrulethickness=\skip54
+\mem@maxheadheight=\skip55
+\mem@maxfootheight=\skip56
+\headwidth=\skip57
+\c@storedpagenumber=\count83
+\memPD=\dimen102
+\m@mabparskip=\skip58
+\thanksmarkwidth=\skip59
+\thanksmarksep=\skip60
+\droptitle=\skip61
+\c@book=\count84
+\c@part=\count85
+\c@chapter=\count86
+\c@section=\count87
+\c@subsection=\count88
+\c@subsubsection=\count89
+\c@paragraph=\count90
+\c@subparagraph=\count91
+\beforechapskip=\skip62
+\midchapskip=\skip63
+\afterchapskip=\skip64
+\chapindent=\skip65
+\bottomsectionskip=\skip66
+\secindent=\skip67
+\beforesecskip=\skip68
+\aftersecskip=\skip69
+\subsecindent=\skip70
+\beforesubsecskip=\skip71
+\aftersubsecskip=\skip72
+\subsubsecindent=\skip73
+\beforesubsubsecskip=\skip74
+\aftersubsubsecskip=\skip75
+\paraindent=\skip76
+\beforeparaskip=\skip77
+\afterparaskip=\skip78
+\subparaindent=\skip79
+\beforesubparaskip=\skip80
+\aftersubparaskip=\skip81
+\pfbreakskip=\skip82
+\c@@ppsavesec=\count92
+\c@@ppsaveapp=\count93
+\ragrparindent=\dimen103
+\everylistparindent=\dimen104
+\parsepi=\skip83
+\topsepi=\skip84
+\itemsepi=\skip85
+\parsepii=\skip86
+\topsepii=\skip87
+\topsepiii=\skip88
+\itemsepii=\skip89
+\itemsepiii=\skip90
+\partopsepii=\skip91
+\partopsepiii=\skip92
+\m@msavetopsep=\skip93
+\m@msavepartopsep=\skip94
+\@enLab=\toks14
+\abstitleskip=\skip95
+\absleftindent=\skip96
+\abs@leftindent=\dimen105
+\absrightindent=\skip97
+\absparindent=\skip98
+\absparsep=\skip99
+\c@vslineno=\count94
+\c@poemline=\count95
+\c@modulo@vs=\count96
+\c@memfvsline=\count97
+\vleftskip=\skip100
+\vrightskip=\skip101
+\stanzaskip=\skip102
+\versewidth=\skip103
+\vgap=\skip104
+\vindent=\skip105
+\vleftmargin=\dimen106
+\c@verse=\count98
+\c@chrsinstr=\count99
+\beforepoemtitleskip=\skip106
+\afterpoemtitleskip=\skip107
+\c@poem=\count100
+\beforePoemTitleskip=\skip108
+\midPoemTitleskip=\skip109
+\afterPoemTitleskip=\skip110
+\col@sep=\dimen107
+\extrarowheight=\dimen108
+\NC@list=\toks15
+\extratabsurround=\skip111
+\backup@length=\skip112
+\TX@col@width=\dimen109
+\TX@old@table=\dimen110
+\TX@old@col=\dimen111
+\TX@target=\dimen112
+\TX@delta=\dimen113
+\TX@cols=\count101
+\TX@ftn=\toks16
+\heavyrulewidth=\dimen114
+\lightrulewidth=\dimen115
+\cmidrulewidth=\dimen116
+\belowrulesep=\dimen117
+\belowbottomsep=\dimen118
+\aboverulesep=\dimen119
+\abovetopsep=\dimen120
+\cmidrulesep=\dimen121
+\cmidrulekern=\dimen122
+\defaultaddspace=\dimen123
+\@cmidla=\count102
+\@cmidlb=\count103
+\@aboverulesep=\dimen124
+\@belowrulesep=\dimen125
+\@thisruleclass=\count104
+\@lastruleclass=\count105
+\@thisrulewidth=\dimen126
+\ctableftskip=\skip113
+\ctabrightskip=\skip114
+\abovecolumnspenalty=\count106
+\@linestogo=\count107
+\@cellstogo=\count108
+\@cellsincolumn=\count109
+\crtok=\toks17
+\@mincolumnwidth=\dimen127
+\c@newflo@tctr=\count110
+\mem@margin@floatbox=\box26
+\@contcwidth=\skip115
+\@contindw=\skip116
+\abovecaptionskip=\skip117
+\belowcaptionskip=\skip118
+\subfloattopskip=\skip119
+\subfloatcapskip=\skip120
+\subfloatcaptopadj=\skip121
+\subfloatbottomskip=\skip122
+\subfloatlabelskip=\skip123
+\subfloatcapmargin=\dimen128
+\c@@contsubnum=\count111
+\m@mscap@capbox=\box27
+\m@mscap@fbox=\box28
+\sidecapsep=\dimen129
+\sidecapwidth=\dimen130
+\m@m@tempdima=\dimen131
+\m@mscapraise=\dimen132
+\sidecapraise=\dimen133
+\m@mscapmainwidth=\dimen134
+\m@mscaplkern=\dimen135
+\beforeepigraphskip=\skip124
+\afterepigraphskip=\skip125
+\epigraphwidth=\skip126
+\epigraphrule=\skip127
+LaTeX Info: Redefining \em on input line 7492.
+LaTeX Info: Redefining \emph on input line 7500.
+\tocentryskip=\skip128
+\tocbaseline=\skip129
+\cftparskip=\skip130
+\cftbeforebookskip=\skip131
+\cftbookindent=\dimen136
+\cftbooknumwidth=\dimen137
+\cftbeforepartskip=\skip132
+\cftpartindent=\skip133
+\cftpartnumwidth=\skip134
+\cftbeforechapterskip=\skip135
+\cftchapterindent=\skip136
+\cftchapternumwidth=\skip137
+\cftbeforesectionskip=\skip138
+\cftsectionindent=\skip139
+\cftsectionnumwidth=\skip140
+\cftbeforesubsectionskip=\skip141
+\cftsubsectionindent=\skip142
+\cftsubsectionnumwidth=\skip143
+\cftbeforesubsubsectionskip=\skip144
+\cftsubsubsectionindent=\skip145
+\cftsubsubsectionnumwidth=\skip146
+\cftbeforeparagraphskip=\skip147
+\cftparagraphindent=\skip148
+\cftparagraphnumwidth=\skip149
+\cftbeforesubparagraphskip=\skip150
+\cftsubparagraphindent=\skip151
+\cftsubparagraphnumwidth=\skip152
+\prechapterprecisshift=\dimen138
+\c@maxsecnumdepth=\count112
+\bibindent=\dimen139
+\bibitemsep=\skip153
+\indexcolsep=\skip154
+\indexrule=\skip155
+\indexmarkstyle=\toks18
+\@indexbox=\insert233
+\glossarycolsep=\dimen140
+\glossaryrule=\dimen141
+\sideparvshift=\skip156
+\sideins=\insert232
+\sidebartopsep=\skip157
+\sidebarhsep=\skip158
+\sidebarvsep=\skip159
+\sidebarwidth=\skip160
+\footmarkwidth=\skip161
+\footmarksep=\skip162
+\footparindent=\skip163
+\footinsdim=\skip164
+\footinsv@r=\insert231
+\@mpfootinsv@r=\insert230
+\m@m@k=\count113
+\m@m@h=\dimen142
+\m@mipn@skip=\skip165
+\sidefootins=\insert229
+\sidefootadjust=\skip166
+\sidefootheight=\skip167
+\sidefoothsep=\skip168
+\sidefootvsep=\skip169
+\sidefootwidth=\skip170
+\m@mdownsf=\skip171
+\c@sidefootnote=\count114
+\sidefootmarkwidth=\skip172
+\sidefootmarksep=\skip173
+\sidefootparindent=\skip174
+\c@pagenote=\count115
+\c@pagenoteshadow=\count116
+\mem@pn@lastkern=\skip175
+\every@verbatim=\toks19
+\afterevery@verbatim=\toks20
+\verbatim@line=\toks21
+\tab@position=\count117
+\verbatim@in@stream=\read1
+\verbatimindent=\skip176
+\verbatim@out=\write3
+\bvboxsep=\skip177
+\c@memfbvline=\count118
+\c@bvlinectr=\count119
+\bvnumlength=\skip178
+\fb@frw=\dimen143
+\fb@frh=\dimen144
+\FrameRule=\dimen145
+\FrameSep=\dimen146
+\c@cp@cntr=\count120
+LaTeX Info: Redefining \: on input line 11958.
+LaTeX Info: Redefining \! on input line 11960.
+\c@ism@mctr=\count121
+\c@xsm@mctr=\count122
+\c@csm@mctr=\count123
+\c@ksm@mctr=\count124
+\c@xksm@mctr=\count125
+\c@cksm@mctr=\count126
+\c@msm@mctr=\count127
+\c@xmsm@mctr=\count128
+\c@cmsm@mctr=\count129
+\c@bsm@mctr=\count130
+\c@workm@mctr=\count131
+\c@sheetsequence=\count132
+\c@lastsheet=\count133
+\c@lastpage=\count134
+\c@figure=\count135
+\c@lofdepth=\count136
+\cftbeforefigureskip=\skip179
+\cftfigureindent=\skip180
+\cftfigurenumwidth=\skip181
+\c@table=\count137
+\c@lotdepth=\count138
+\cftbeforetableskip=\skip182
+\cfttableindent=\skip183
+\cfttablenumwidth=\skip184
+Package abstract [2008/07/23] emulated by memoir.
+Package appendix [2008/07/23] emulated by memoir.
+Package array [2008/09/09] emulated by memoir.
+Package booktabs [2008/07/23] emulated by memoir.
+Package ccaption [2008/07/23] emulated by memoir.
+Package changepage [2008/07/23] emulated by memoir.
+Package chngcntr [2008/07/23] emulated by memoir.
+Package chngpage [2008/07/23] emulated by memoir.
+Package crop emulated by memoir.
+Package dcolumn [2008/07/23] emulated by memoir.
+Package delarray [2008/07/23] emulated by memoir.
+Package enumerate [2008/07/23] emulated by memoir.
+Package epigraph [2008/07/23] emulated by memoir.
+Package ifmtarg [2008/07/23] emulated by memoir.
+Package ifetex [2008/07/23] emulated by memoir.
+Package index [2008/07/23] emulated by memoir.
+Package makeidx [2008/07/23] emulated by memoir.
+Package moreverb [2008/07/23] emulated by memoir.
+Package mparhack [2008/07/23] emulated by memoir.
+Package needspace [2008/07/23] emulated by memoir.
+Package newfile [2008/07/23] emulated by memoir.
+Package nextpage [2008/07/23] emulated by memoir.
+Package pagenote [2008/07/23] emulated by memoir.
+Package parskip [2008/07/23] emulated by memoir.
+Package patchcmd [2008/07/23] emulated by memoir.
+Package setspace [2008/07/23] emulated by memoir.
+Package shortvrb [2008/07/23] emulated by memoir.
+Package showidx [2008/07/23] emulated by memoir.
+Package tabularx [2008/07/23] emulated by memoir.
+Package titleref [2008/07/23] emulated by memoir.
+Package titling [2008/07/23] emulated by memoir.
+Package tocbibind [2008/07/23] emulated by memoir.
+Package tocloft [2008/07/23] emulated by memoir.
+Package tocvsec2 [2008/07/23] emulated by memoir.
+Package verbatim [2008/07/23] emulated by memoir.
+Package verse [2008/07/23] emulated by memoir.
+
+(/usr/share/texlive/texmf-dist/tex/latex/memoir/mempatch.sty
+Package: mempatch 2009/07/24 v6.0f Patches for memoir class v1.6180339
+))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks22
+\pgfutil@tempdima=\dimen147
+\pgfutil@tempdimb=\dimen148
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common-lists.t
+ex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box29
+(/usr/share/texlive/texmf-dist/tex/latex/ms/everyshi.sty
+Package: everyshi 2001/05/15 v3.00 EveryShipout Package (MS)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+Package: pgfrcs 2013/12/20 v3.0.0 (rcs-revision 1.28)
+))
+Package: pgf 2013/12/18 v3.0.0 (rcs-revision 1.14)
+
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2014/04/25 v1.0g Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2014/05/08 v1.15 key=value parser (DPC)
+\KV@toks@=\toks23
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2009/02/05 v1.0o Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 1999/03/16 v1.09 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/graphics.cfg
+File: graphics.cfg 2010/04/23 v1.9 graphics configuration of TeX Live
+)
+Package graphics Info: Driver file: xetex.def on input line 91.
+
+(/usr/share/texlive/texmf-dist/tex/xelatex/xetex-def/xetex.def
+File: xetex.def 2014/07/25 v4.03 LaTeX color/graphics driver for XeTeX (RRM/JK)
+
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2013/11/30 v3.0.0 (rcs-revision 1.47)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks24
+\pgfkeys@temptoks=\toks25
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeysfiltered.code.t
+ex
+\pgfkeys@tmptoks=\toks26
+))
+\pgf@x=\dimen151
+\pgf@y=\dimen152
+\pgf@xa=\dimen153
+\pgf@ya=\dimen154
+\pgf@xb=\dimen155
+\pgf@yb=\dimen156
+\pgf@xc=\dimen157
+\pgf@yc=\dimen158
+\w@pgf@writea=\write4
+\r@pgf@reada=\read2
+\c@pgf@counta=\count139
+\c@pgf@countb=\count140
+\c@pgf@countc=\count141
+\c@pgf@countd=\count142
+\t@pgf@toka=\toks27
+\t@pgf@tokb=\toks28
+\t@pgf@tokc=\toks29
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2008/05/14  (rcs-revision 1.7)
+)
+Driver file for pgf: pgfsys-xetex.def
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.def
+File: pgfsys-xetex.def 2013/07/16  (rcs-revision 1.9)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2013/08/28  (rcs-revision 1.12)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f
+File: pgfsys-common-pdf.def 2013/10/10  (rcs-revision 1.13)
+)
+\pgfsys@objnum=\count143
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex
+File: pgfsyssoftpath.code.tex 2013/09/09  (rcs-revision 1.9)
+\pgfsyssoftpath@smallbuffer@items=\count144
+\pgfsyssoftpath@bigbuffer@items=\count145
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex
+File: pgfsysprotocol.code.tex 2006/10/16  (rcs-revision 1.4)
+)) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2007/01/21 v2.11 LaTeX color extensions (UK)
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/color.cfg
+File: color.cfg 2007/01/18 v1.5 color configuration of teTeX/TeXLive
+)
+Package xcolor Info: Driver file: xetex.def on input line 225.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1337.
+Package xcolor Info: Model `RGB' extended on input line 1353.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1355.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1356.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1357.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1358.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1359.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1360.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2010/04/11 v3.0.0 (rcs-revision 1.7)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen159
+\pgfmath@count=\count146
+\pgfmath@box=\box30
+\pgfmath@toks=\toks30
+\pgfmath@stack@operand=\toks31
+\pgfmath@stack@operation=\toks32
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonomet
+ric.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.cod
+e.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison
+.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerari
+thmetics.code.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count147
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.te
+x
+File: pgfcorepoints.code.tex 2013/10/07  (rcs-revision 1.27)
+\pgf@picminx=\dimen160
+\pgf@picmaxx=\dimen161
+\pgf@picminy=\dimen162
+\pgf@picmaxy=\dimen163
+\pgf@pathminx=\dimen164
+\pgf@pathmaxx=\dimen165
+\pgf@pathminy=\dimen166
+\pgf@pathmaxy=\dimen167
+\pgf@xx=\dimen168
+\pgf@xy=\dimen169
+\pgf@yx=\dimen170
+\pgf@yy=\dimen171
+\pgf@zx=\dimen172
+\pgf@zy=\dimen173
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.
+code.tex
+File: pgfcorepathconstruct.code.tex 2013/10/07  (rcs-revision 1.29)
+\pgf@path@lastx=\dimen174
+\pgf@path@lasty=\dimen175
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code
+.tex
+File: pgfcorepathusage.code.tex 2013/12/13  (rcs-revision 1.23)
+\pgf@shorten@end@additional=\dimen176
+\pgf@shorten@start@additional=\dimen177
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.te
+x
+File: pgfcorescopes.code.tex 2013/10/09  (rcs-revision 1.44)
+\pgfpic=\box31
+\pgf@hbox=\box32
+\pgf@layerbox@main=\box33
+\pgf@picture@serial@count=\count148
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.c
+ode.tex
+File: pgfcoregraphicstate.code.tex 2013/09/19  (rcs-revision 1.11)
+\pgflinewidth=\dimen178
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformation
+s.code.tex
+File: pgfcoretransformations.code.tex 2013/10/10  (rcs-revision 1.17)
+\pgf@pt@x=\dimen179
+\pgf@pt@y=\dimen180
+\pgf@pt@temp=\dimen181
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2008/10/09  (rcs-revision 1.3)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.t
+ex
+File: pgfcoreobjects.code.tex 2006/10/11  (rcs-revision 1.2)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing
+.code.tex
+File: pgfcorepathprocessing.code.tex 2013/09/09  (rcs-revision 1.9)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.te
+x
+File: pgfcorearrows.code.tex 2013/11/07  (rcs-revision 1.40)
+\pgfarrowsep=\dimen182
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2013/07/15  (rcs-revision 1.15)
+\pgf@max=\dimen183
+\pgf@sys@shading@range@num=\count149
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2013/07/15  (rcs-revision 1.18)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.
+tex
+File: pgfcoreexternal.code.tex 2013/07/15  (rcs-revision 1.20)
+\pgfexternal@startupbox=\box34
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.te
+x
+File: pgfcorelayers.code.tex 2013/07/18  (rcs-revision 1.7)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.c
+ode.tex
+File: pgfcoretransparency.code.tex 2013/09/30  (rcs-revision 1.5)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.
+tex
+File: pgfcorepatterns.code.tex 2013/11/07  (rcs-revision 1.5)
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2013/10/31  (rcs-revision 1.34)
+\pgfnodeparttextbox=\box35
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2013/07/31  (rcs-revision 1.12)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65
+.sty
+Package: pgfcomp-version-0-65 2007/07/03 v3.0.0 (rcs-revision 1.7)
+\pgf@nodesepstart=\dimen184
+\pgf@nodesepend=\dimen185
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18
+.sty
+Package: pgfcomp-version-1-18 2007/07/23 v3.0.0 (rcs-revision 1.1)
+)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2013/12/13 v3.0.0 (rcs-revision 1.25)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)
+\pgffor@iter=\dimen186
+\pgffor@skip=\dimen187
+\pgffor@stack=\toks33
+\pgffor@toks=\toks34
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2013/12/13 v3.0.0 (rcs-revision 1.142)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
+.code.tex
+File: pgflibraryplothandlers.code.tex 2013/08/31 v3.0.0 (rcs-revision 1.20)
+\pgf@plot@mark@count=\count150
+\pgfplotmarksize=\dimen188
+)
+\tikz@lastx=\dimen189
+\tikz@lasty=\dimen190
+\tikz@lastxsaved=\dimen191
+\tikz@lastysaved=\dimen192
+\tikzleveldistance=\dimen193
+\tikzsiblingdistance=\dimen194
+\tikz@figbox=\box36
+\tikz@figbox@bg=\box37
+\tikz@tempbox=\box38
+\tikz@tempbox@bg=\box39
+\tikztreelevel=\count151
+\tikznumberofchildren=\count152
+\tikznumberofcurrentchild=\count153
+\tikz@fig@count=\count154
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2013/09/17  (rcs-revision 1.8)
+\pgfmatrixcurrentrow=\count155
+\pgfmatrixcurrentcolumn=\count156
+\pgf@matrix@numberofcolumns=\count157
+)
+\tikz@expandcount=\count158
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2008/06/17 v3.0.0 (rcs-revision 1.2)
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshadows.code.tex
+File: tikzlibraryshadows.code.tex 2008/01/13 v3.0.0 (rcs-revision 1.3)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2009/11/15 v3.0.0 (rcs-revision 1.2)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings.code
+.tex
+File: pgflibraryfadings.code.tex 2008/02/07 v3.0.0 (rcs-revision 1.3)
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.code.tex
+File: tikzlibraryshapes.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
+s.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2008/06/26 v3.0.0 (rcs-revision 1.1)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.misc.code.tex
+File: tikzlibraryshapes.misc.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
+s.misc.code.tex
+File: pgflibraryshapes.misc.code.tex 2013/07/18 v3.0.0 (rcs-revision 1.5)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.symbols.code.tex
+File: tikzlibraryshapes.symbols.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
+s.symbols.code.tex
+File: pgflibraryshapes.symbols.code.tex 2013/09/11 v3.0.0 (rcs-revision 1.6)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.arrows.code.tex
+File: tikzlibraryshapes.arrows.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
+s.arrows.code.tex
+File: pgflibraryshapes.arrows.code.tex 2008/06/26 v3.0.0 (rcs-revision 1.1)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.callouts.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
+s.callouts.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryshapes.multipart.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshape
+s.multipart.code.tex
+File: pgflibraryshapes.multipart.code.tex 2010/01/07 v3.0.0 (rcs-revision 1.2)
+\pgfnodepartlowerbox=\box40
+\pgfnodeparttwobox=\box41
+\pgfnodepartthreebox=\box42
+\pgfnodepartfourbox=\box43
+\pgfnodeparttwentybox=\box44
+\pgfnodepartnineteenbox=\box45
+\pgfnodeparteighteenbox=\box46
+\pgfnodepartseventeenbox=\box47
+\pgfnodepartsixteenbox=\box48
+\pgfnodepartfifteenbox=\box49
+\pgfnodepartfourteenbox=\box50
+\pgfnodepartthirteenbox=\box51
+\pgfnodeparttwelvebox=\box52
+\pgfnodepartelevenbox=\box53
+\pgfnodeparttenbox=\box54
+\pgfnodepartninebox=\box55
+\pgfnodeparteightbox=\box56
+\pgfnodepartsevenbox=\box57
+\pgfnodepartsixbox=\box58
+\pgfnodepartfivebox=\box59
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryarrows.code.tex
+File: tikzlibraryarrows.code.tex 2008/01/09 v3.0.0 (rcs-revision 1.1)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.
+tex
+File: pgflibraryarrows.code.tex 2013/09/23 v3.0.0 (rcs-revision 1.16)
+\arrowsize=\dimen195
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarychains.code.tex
+File: tikzlibrarychains.code.tex 2013/07/15 v3.0.0 (rcs-revision 1.6)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2008/10/06 v3.0.0 (rcs-revision 1.7)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2013/07/15 v3.0.0 (rcs-revision 1.9)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarydecorations.pathmorphing.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarydecorations.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.cod
+e.tex
+\pgfdecoratedcompleteddistance=\dimen196
+\pgfdecoratedremainingdistance=\dimen197
+\pgfdecoratedinputsegmentcompleteddistance=\dimen198
+\pgfdecoratedinputsegmentremainingdistance=\dimen199
+\pgf@decorate@distancetomove=\dimen200
+\pgf@decorate@repeatstate=\count159
+\pgfdecorationsegmentamplitude=\dimen201
+\pgfdecorationsegmentlength=\dimen202
+)
+\tikz@lib@dec@box=\box60
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrary
+decorations.pathmorphing.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarypatterns.code.tex
+File: tikzlibrarypatterns.code.tex 2008/01/15 v3.0.0 (rcs-revision 1.2)
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibrarypatterns.cod
+e.tex
+File: pgflibrarypatterns.code.tex 2008/03/03 v3.0.0 (rcs-revision 1.13)
+))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarytrees.code.tex
+File: tikzlibrarytrees.code.tex 2008/02/24 v3.0.0 (rcs-revision 1.2)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryautomata.code.tex
+File: tikzlibraryautomata.code.tex 2008/07/14 v3.0.0 (rcs-revision 1.3)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2013/07/12 v3.0.0 (rcs-revision 1.5)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/rotating/rotating.sty
+Package: rotating 2009/03/28 v2.16a rotated objects in LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2001/05/26 v1.1c Standard LaTeX ifthen package (DPC)
+)
+\c@r@tfl@t=\count160
+\rotFPtop=\skip185
+\rotFPbot=\skip186
+\rot@float@box=\box61
+\rot@mess@toks=\toks35
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarycalendar.code.tex
+File: tikzlibrarycalendar.code.tex 2013/07/15 v3.0.0 (rcs-revision 1.3)
+
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfcalendar.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfcalendar.code.tex
+File: pgfcalendar.code.tex 2007/07/23 v3.0.0 (rcs-revision 1.11)
+\pgfcalendarcurrentjulian=\count161
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibraryer.code.tex
+File: tikzlibraryer.code.tex 2008/02/20 v3.0.0 (rcs-revision 1.2)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarydecorations.markings.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrary
+decorations.markings.code.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/comment/comment.sty
+\CommentStream=\write5
+
+Excluding comment 'comment')
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+Package: pdfpages 2013/08/25 v0.4v Insert pages of external PDF documents (AM)
+
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2007/08/22 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count162
+\calc@Bcount=\count163
+\calc@Adimen=\dimen203
+\calc@Bdimen=\dimen204
+\calc@Askip=\skip187
+\calc@Bskip=\skip188
+LaTeX Info: Redefining \setlength on input line 75.
+LaTeX Info: Redefining \addtolength on input line 76.
+\calc@Ccount=\count164
+\calc@Cskip=\skip189
+)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2013/10/06 v2.0d eso-pic (RN)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/atbegshi.sty
+Package: atbegshi 2011/10/05 v1.16 At begin shipout hook (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/infwarerr.sty
+Package: infwarerr 2010/04/08 v1.3 Providing info/warning/error messages (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ltxcmds.sty
+Package: ltxcmds 2011/11/09 v1.22 LaTeX kernel commands for general use (HO)
+)))
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/ppxetex.def
+File: ppxetex.def 2013/08/25 v0.4v Pdfpages driver for XeTeX (AM)
+)
+\AM@pagebox=\box62
+\AM@toc@title=\toks36
+\c@AM@survey=\count165
+\AM@templatesizebox=\box63
+)
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/epstopdf.sty
+Package: epstopdf 2010/02/09 v2.5 Conversion with epstopdf on the fly (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/epstopdf-base.sty
+Package: epstopdf-base 2010/02/09 v2.5 Base part for package epstopdf
+
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/grfext.sty
+Package: grfext 2010/08/19 v1.1 Manage graphics extensions (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/kvdefinekeys.sty
+Package: kvdefinekeys 2011/04/07 v1.3 Define keys (HO)
+))
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/kvoptions.sty
+Package: kvoptions 2011/06/30 v3.11 Key value format for package options (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/kvsetkeys.sty
+Package: kvsetkeys 2012/04/25 v1.16 Key value parser (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/etexcmds.sty
+Package: etexcmds 2011/02/16 v1.5 Avoid name clashes with e-TeX commands (HO)
+Package etexcmds Info: Could not find \expanded.
+(etexcmds)             That can mean that you are not using pdfTeX 1.50 or
+(etexcmds)             that some package has redefined \expanded.
+(etexcmds)             In the latter case, load this package earlier.
+)))
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/pdftexcmds.sty
+Package: pdftexcmds 2011/11/29 v0.20 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: LuaTeX not detected.
+Package pdftexcmds Info: pdfTeX >= 1.30 not detected.
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+)
+
+Package epstopdf Warning: Drivers other than `pdftex.def' are not supported.
+
+)) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2012/11/06 v6.83m Hypertext links for LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/hobsub-hyperref.sty
+Package: hobsub-hyperref 2012/05/28 v1.13 Bundle oberdiek, subset hyperref (HO)
+
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/hobsub-generic.sty
+Package: hobsub-generic 2012/05/28 v1.13 Bundle oberdiek, subset generic (HO)
+Package: hobsub 2012/05/28 v1.13 Construct package bundles (HO)
+Package hobsub Info: Skipping package `infwarerr' (already loaded).
+Package hobsub Info: Skipping package `ltxcmds' (already loaded).
+Package hobsub Info: Skipping package `ifluatex' (already loaded).
+Package: ifvtex 2010/03/01 v1.5 Detect VTeX and its facilities (HO)
+Package ifvtex Info: VTeX not detected.
+Package: intcalc 2007/09/27 v1.1 Expandable calculations with integers (HO)
+Package hobsub Info: Skipping package `ifpdf' (already loaded).
+Package hobsub Info: Skipping package `etexcmds' (already loaded).
+Package hobsub Info: Skipping package `kvsetkeys' (already loaded).
+Package hobsub Info: Skipping package `kvdefinekeys' (already loaded).
+Package hobsub Info: Skipping package `pdftexcmds' (already loaded).
+Package: pdfescape 2011/11/25 v1.13 Implements pdfTeX's escape features (HO)
+Package: bigintcalc 2012/04/08 v1.3 Expandable calculations on big integers (HO
+)
+Package: bitset 2011/01/30 v1.1 Handle bit-vector datatype (HO)
+Package: uniquecounter 2011/01/30 v1.2 Provide unlimited unique counter (HO)
+)
+Package hobsub Info: Skipping package `hobsub' (already loaded).
+Package: letltxmacro 2010/09/02 v1.4 Let assignment for LaTeX macros (HO)
+Package: hopatch 2012/05/28 v1.2 Wrapper for package hooks (HO)
+Package: xcolor-patch 2011/01/30 xcolor patch
+Package: atveryend 2011/06/30 v1.8 Hooks at the very end of document (HO)
+Package atveryend Info: \enddocument detected (standard20110627).
+Package hobsub Info: Skipping package `atbegshi' (already loaded).
+Package: refcount 2011/10/16 v3.4 Data extraction from label references (HO)
+Package: hycolor 2011/01/30 v1.7 Color options for hyperref/bookmark (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/auxhook.sty
+Package: auxhook 2011/03/04 v1.3 Hooks for auxiliary files (HO)
+)
+\@linkdim=\dimen205
+\Hy@linkcounter=\count166
+\Hy@pagecounter=\count167
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2012/11/06 v6.83m Hyperref: PDFDocEncoding definition (HO)
+)
+\Hy@SavedSpaceFactor=\count168
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/hyperref.cfg
+File: hyperref.cfg 2002/06/06 v1.2 hyperref configuration of TeXLive
+)
+Package hyperref Info: Option `final' set `true' on input line 4319.
+Package hyperref Info: Option `colorlinks' set `true' on input line 4319.
+Package hyperref Info: Hyper figures OFF on input line 4443.
+Package hyperref Info: Link nesting OFF on input line 4448.
+Package hyperref Info: Hyper index ON on input line 4451.
+Package hyperref Info: Plain pages OFF on input line 4458.
+Package hyperref Info: Backreferencing OFF on input line 4463.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4688.
+\c@Hy@tempcnt=\count169
+
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip10
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 5041.
+\XeTeXLinkMargin=\dimen206
+\Fld@menulength=\count170
+\Field@Width=\dimen207
+\Fld@charsize=\dimen208
+Package hyperref Info: Hyper figures OFF on input line 6295.
+Package hyperref Info: Link nesting OFF on input line 6300.
+Package hyperref Info: Hyper index ON on input line 6303.
+Package hyperref Info: backreferencing OFF on input line 6310.
+Package hyperref Info: Link coloring ON on input line 6313.
+Package hyperref Info: Link coloring with OCG OFF on input line 6320.
+Package hyperref Info: PDF/A mode OFF on input line 6325.
+LaTeX Info: Redefining \ref on input line 6365.
+LaTeX Info: Redefining \pageref on input line 6369.
+\Hy@abspage=\count171
+\c@Item=\count172
+\c@Hfootnote=\count173
+)
+(/usr/share/texlive/texmf-dist/tex/latex/memoir/memhfixc.sty
+Package: memhfixc 2013/05/30 v1.17 nameref/hyperref package fixes for memoir cl
+ass
+\c@memhycontfloat=\count174
+\c@Hpagenote=\count175
+)
+
+Package hyperref Message: Driver (autodetected): hxetex.
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2012/11/06 v6.83m Hyperref driver for XeTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2012/11/06 v6.83m Hyperref: PDF Unicode definition (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/stringenc.sty
+Package: stringenc 2011/12/02 v1.10 Convert strings between diff. encodings (HO
+)
+)
+\pdfm@box=\box64
+\c@Hy@AnnotLevel=\count176
+\HyField@AnnotCount=\count177
+\Fld@listcount=\count178
+\c@bookmark@seq@number=\count179
+
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/rerunfilecheck.sty
+Package: rerunfilecheck 2011/04/15 v1.7 Rerun checks for auxiliary files (HO)
+Package rerunfilecheck Info: Feature \pdfmdfivesum is not available
+(rerunfilecheck)             (e.g. pdfTeX or LuaTeX with package `pdftexcmds').
+
+(rerunfilecheck)             Therefore file contents cannot be checked efficien
+tly
+(rerunfilecheck)             and the loading of the package is aborted.
+)
+\Hy@SectionHShift=\skip190
+)
+\mini-dev@idxfile=\write6
+\openout6 = `mini-dev.idx'.
+
+
+Writing index file mini-dev.idx 
+\mini-devmemglofile=\write7
+\openout7 = `mini-dev.glo'.
+
+Writing glossary file mini-dev.glo 
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.sty
+Package: fontspec 2014/06/21 v2.4a Font selection for XeLaTeX and LuaLaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2014/09/15 v5423 L3 programming layer (loader) 
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3-code.tex
+Package: expl3 2014/09/15 v5423 L3 programming layer (code) 
+L3 Module: l3bootstrap 2014/08/23 v5354 L3 Bootstrap code
+L3 Module: l3names 2014/08/22 v5343 L3 Namespace for primitives
+L3 Module: l3basics 2014/08/24 v5364 L3 Basic definitions
+L3 Module: l3expan 2014/08/22 v5349 L3 Argument expansion
+L3 Module: l3tl 2014/08/24 v5359 L3 Token lists
+L3 Module: l3str 2014/08/24 v5368 L3 Strings
+L3 Module: l3seq 2014/08/23 v5354 L3 Sequences and stacks
+L3 Module: l3int 2014/09/14 v5421 L3 Integers
+\c_max_int=\count180
+\l_tmpa_int=\count181
+\l_tmpb_int=\count182
+\g_tmpa_int=\count183
+\g_tmpb_int=\count184
+L3 Module: l3quark 2014/08/23 v5354 L3 Quarks
+L3 Module: l3prg 2014/08/23 v5354 L3 Control structures
+\g__prg_map_int=\count185
+L3 Module: l3clist 2014/08/23 v5354 L3 Comma separated lists
+L3 Module: l3token 2014/09/15 v5422 L3 Experimental token manipulation
+L3 Module: l3prop 2014/08/23 v5354 L3 Property lists
+L3 Module: l3msg 2014/08/24 v5358 L3 Messages
+L3 Module: l3file 2014/08/24 v5369 L3 File and I/O operations
+\l_iow_line_count_int=\count186
+\l__iow_target_count_int=\count187
+\l__iow_current_line_int=\count188
+\l__iow_current_word_int=\count189
+\l__iow_current_indentation_int=\count190
+L3 Module: l3skip 2014/08/23 v5354 L3 Dimensions and skips
+Normal \dimen register pool exhausted, switching to extended pool.
+\c_zero_dim=\dimen256
+\c_max_dim=\dimen257
+\l_tmpa_dim=\dimen258
+\l_tmpb_dim=\dimen259
+\g_tmpa_dim=\dimen260
+\g_tmpb_dim=\dimen261
+\c_zero_skip=\skip191
+\c_max_skip=\skip192
+\l_tmpa_skip=\skip193
+\l_tmpb_skip=\skip194
+\g_tmpa_skip=\skip195
+\g_tmpb_skip=\skip196
+\c_zero_muskip=\muskip11
+\c_max_muskip=\muskip12
+\l_tmpa_muskip=\muskip13
+\l_tmpb_muskip=\muskip14
+\g_tmpa_muskip=\muskip15
+\g_tmpb_muskip=\muskip16
+L3 Module: l3keys 2014/08/23 v5354 L3 Key-value interfaces
+\g__keyval_level_int=\count191
+\l_keys_choice_int=\count192
+L3 Module: l3fp 2014/08/22 v5336 L3 Floating points
+\c__fp_leading_shift_int=\count193
+\c__fp_middle_shift_int=\count194
+\c__fp_trailing_shift_int=\count195
+\c__fp_big_leading_shift_int=\count196
+Normal \count register pool exhausted, switching to extended pool.
+\c__fp_big_middle_shift_int=\count277
+\c__fp_big_trailing_shift_int=\count278
+\c__fp_Bigg_leading_shift_int=\count279
+\c__fp_Bigg_middle_shift_int=\count280
+\c__fp_Bigg_trailing_shift_int=\count281
+L3 Module: l3box 2014/08/23 v5354 L3 Experimental boxes
+\c_empty_box=\box65
+\l_tmpa_box=\box66
+\l_tmpb_box=\box67
+\g_tmpa_box=\box68
+\g_tmpb_box=\box69
+L3 Module: l3coffins 2014/08/23 v5354 L3 Coffin code layer
+\l__coffin_internal_box=\box70
+\l__coffin_internal_dim=\dimen262
+\l__coffin_offset_x_dim=\dimen263
+\l__coffin_offset_y_dim=\dimen264
+\l__coffin_x_dim=\dimen265
+\l__coffin_y_dim=\dimen266
+\l__coffin_x_prime_dim=\dimen267
+\l__coffin_y_prime_dim=\dimen268
+\c_empty_coffin=\box71
+\l__coffin_aligned_coffin=\box72
+\l__coffin_aligned_internal_coffin=\box73
+\l_tmpa_coffin=\box74
+\l_tmpb_coffin=\box75
+\l__coffin_display_coffin=\box76
+\l__coffin_display_coord_coffin=\box77
+\l__coffin_display_pole_coffin=\box78
+\l__coffin_display_offset_dim=\dimen269
+\l__coffin_display_x_dim=\dimen270
+\l__coffin_display_y_dim=\dimen271
+L3 Module: l3color 2014/08/23 v5354 L3 Experimental color support
+L3 Module: l3candidates 2014/08/24 v5366 L3 Experimental additions to l3kernel
+\l__box_top_dim=\dimen272
+\l__box_bottom_dim=\dimen273
+\l__box_left_dim=\dimen274
+\l__box_right_dim=\dimen275
+\l__box_top_new_dim=\dimen276
+\l__box_bottom_new_dim=\dimen277
+\l__box_left_new_dim=\dimen278
+\l__box_right_new_dim=\dimen279
+\l__box_internal_box=\box79
+\l__coffin_bounding_shift_dim=\dimen280
+\l__coffin_left_corner_dim=\dimen281
+\l__coffin_right_corner_dim=\dimen282
+\l__coffin_bottom_corner_dim=\dimen283
+\l__coffin_top_corner_dim=\dimen284
+\l__coffin_scaled_total_height_dim=\dimen285
+\l__coffin_scaled_width_dim=\dimen286
+)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/l3unicode-data.def
+File: l3unicode-data.def 2014/08/12 v5276 L3 Unicode data
+)
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/l3xdvipdfmx.def
+File: l3xdvidpfmx.def 2014/08/24 v5366 L3 Experimental driver: xdvipdfmx
+))
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2014/09/15 v5423 L3 Experimental document command parser
+\l__xparse_current_arg_int=\count282
+\l__xparse_m_args_int=\count283
+\l__xparse_mandatory_args_int=\count284
+\l__xparse_processor_int=\count285
+\l__xparse_v_nesting_int=\count286
+)
+\l_fontspec_script_int=\count287
+\l_fontspec_language_int=\count288
+\l_fontspec_strnum_int=\count289
+\l__fontspec_tmpa_dim=\dimen287
+\l__fontspec_tmpb_dim=\dimen288
+\l__fontspec_tmpc_dim=\dimen289
+Variant \tl_gset:cV already defined; not changing it on line 71
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-patches.sty
+Package: fontspec-patches 2014/06/21 v2.4a Font selection for XeLaTeX and LuaLa
+TeX
+LaTeX Info: Redefining \em on input line 38.
+LaTeX Info: Redefining \emph on input line 46.
+LaTeX Info: Redefining \- on input line 49.
+.................................................
+. LaTeX info: "xparse/redefine-command"
+. 
+. Redefining command \oldstylenums with sig. 'm' on line 144.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \liningnums with sig. 'm' on line 148.
+.................................................
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2014/06/21 v2.4a Font selection for XeLaTeX and LuaLaTe
+X
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2005/09/27 v1.99g Standard LaTeX package
+
+(/usr/share/texlive/texmf-dist/tex/latex/euenc/eu1enc.def
+File: eu1enc.def 2010/05/27 v0.1h Experimental Unicode font encodings
+)
+LaTeX Font Info:    Try loading font information for EU1+lmr on input line 100.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/euenc/eu1lmr.fd
+File: eu1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
+))
+(/usr/share/texlive/texmf-dist/tex/xelatex/xunicode/xunicode.sty
+File: xunicode.sty 2011/09/09 v0.981 provides access to latin accents and many 
+other characters in Unicode lower plane
+
+(/usr/share/texmf/tex/latex/tipa/t3enc.def
+File: t3enc.def 2001/12/31 T3 encoding
+LaTeX Font Info:    Try loading font information for EU1+lmss on input line 357
+.
+
+(/usr/share/texlive/texmf-dist/tex/latex/euenc/eu1lmss.fd
+File: eu1lmss.fd 2009/10/30 v1.6 Font defs for Latin Modern
+))
+\tipaTiiicode=\count290
+\tipasavetokens=\toks37
+\tipachecktokens=\toks38
+)
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \fontspec with sig. 'O{}mO{}' on line 41.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setmainfont with sig. 'O{}mO{}' on line 47.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setsansfont with sig. 'O{}mO{}' on line 53.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setmonofont with sig. 'O{}mO{}' on line 59.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setmathrm with sig. 'O{}mO{}' on line 68.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setboldmathrm with sig. 'O{}mO{}' on line 72.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setmathsf with sig. 'O{}mO{}' on line 76.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \setmathtt with sig. 'O{}mO{}' on line 80.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newfontfamily with sig. 'mO{}mO{}' on line 99.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newfontface with sig. 'mO{}mO{}' on line 103.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \defaultfontfeatures with sig. 't+om' on line 112.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \addfontfeatures with sig. 'm' on line 170.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newfontfeature with sig. 'mm' on line 181.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newAATfeature with sig. 'mmmm' on line 189.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newopentypefeature with sig. 'mmm' on line 197.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \aliasfontfeature with sig. 'mm' on line 226.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \aliasfontfeatureoption with sig. 'mmm' on line 228.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newfontscript with sig. 'mm' on line 233.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \newfontlanguage with sig. 'mm' on line 259.
+.................................................
+.................................................
+. LaTeX info: "xparse/define-command"
+. 
+. Defining command \DeclareFontsExtensions with sig. 'm' on line 279.
+.................................................
+Variant \prop_gput:cnV already defined; not changing it on line 662
+Variant \prop_gput:cnx already defined; not changing it on line 663
+\l__fontspec_tmp_int=\count291
+LaTeX Info: Redefining \itshape on input line 2193.
+LaTeX Info: Redefining \slshape on input line 2198.
+LaTeX Info: Redefining \scshape on input line 2203.
+LaTeX Info: Redefining \upshape on input line 2208.
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+\g__file_internal_ior=\read3
+\g__fontspec_family_lmroman12-regular.otf_int=\count292
+.................................................
+. fontspec info: "defining-font"
+. 
+. Font family 'lmroman12-regular.otf(0)' created for font
+. 'lmroman12-regular.otf' with options [Ligatures=TeX,Ligatures=TeX].
+. 
+. This font family consists of the following shapes:
+. 
+. * 'normal' with NFSS spec.:
+. 
+. <->"[lmroman12-regular.otf]/OT:script=latn;language=DFLT;mapping=tex-text;map
+ping=tex-text;"
+. 
+. * 'small caps' with NFSS spec.:
+. 
+. and font adjustment code:
+. 
+.................................................
+
+(/usr/share/texlive/texmf-dist/tex/generic/ulem/ulem.sty
+\UL@box=\box80
+\UL@hyphenbox=\box81
+Normal \skip register pool exhausted, switching to extended pool.
+\UL@skip=\skip256
+\UL@hook=\toks39
+\UL@height=\dimen290
+\UL@pe=\count293
+\UL@pixel=\dimen291
+\ULC@box=\box82
+Package: ulem 2012/05/18
+\ULdepth=\dimen292
+)
+(/usr/share/texlive/texmf-dist/tex/latex/sttools/floatpag.sty
+Package: floatpag 2012/05/29 v1.1 Different pagestyles on float pages
+Package: floatpag 1999/04/29 FLOAT PAGESTYLE
+)
+
+******************************************************
+Stock height and width: 699.36879pt by 537.75691pt
+Top and edge trims: 0pt and 0pt
+Page height and width: 699.36879pt by 537.75691pt
+Text height and width: 540.60236pt by 381pt
+Spine and edge margins: 85.35803pt and 71.13188pt
+Upper and lower margins: 56.9055pt and 101.86093pt
+Headheight and headsep: 12pt and 19.8738pt
+Footskip: 56.9055pt
+Columnsep and columnseprule: 10pt and 0pt
+Marginparsep and marginparwidth: 7pt and 57.13188pt
+Sidecapsep and sidecapwidth: 7pt and 102pt
+Sidebarhsep and sidebarwidth: 7pt and 102pt
+Sidebarvsep and sidebartopsep: 14.5pt and 0pt
+Sidebarheight: 546.64995pt
+Sidefoothsep and sidefootwidth: 7pt and 102pt
+Sidefootvsep and sidefootheight: 14.5pt and 546.64995pt
+******************************************************
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2014/09/25 3.9l The Babel package
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2012/08/20 v3.3p English support from the babel system
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.def
+File: babel.def 2014/09/25 3.9l Babel common definitions
+\babel@savecnt=\count294
+\U@D=\dimen293
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel/xebabel.def))
+\l@canadian = a dialect from \language\l@american 
+\l@australian = a dialect from \language\l@british 
+\l@newzealand = a dialect from \language\l@british 
+))
+(/usr/share/texlive/texmf-dist/tex/latex/datetime/datetime.sty
+Package: datetime 2013/09/10 v2.59 Date Time Package
+
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2011/01/03 v2.1 e-TeX tools for LaTeX
+\etb@tempcnta=\count295
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fmtcount/fmtcount.sty
+Package: fmtcount 2014/07/18 v3.00
+
+(/usr/share/texlive/texmf-dist/tex/latex/fmtcount/fcprefix.sty
+Package: fcprefix 2012/09/28
+
+(/usr/share/texlive/texmf-dist/tex/latex/fmtcount/fcnumparser.sty
+Package: fcnumparser 2012/09/28
+\fc@digit@counter=\count296
+))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0
+\@emptytoks=\toks40
+\ex@=\dimen294
+)
+\c@padzeroesN=\count297
+\fc@tmpcatcode=\count298
+
+(/usr/share/texlive/texmf-dist/tex/latex/fmtcount/fc-english.def
+File: fc-english.def 2013/08/17
+)
+\@DT@modctr=\count299
+\@ordinalctr=\count300
+\@orgargctr=\count301
+\@strctr=\count302
+\@tmpstrctr=\count303
+\@DT@loopN=\count304
+\@DT@X=\count305
+
+
+Package fmtcount Warning: \ordinal already defined use \FCordinal instead. on i
+nput line 489.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/datetime/datetime-defaults.sty
+Package: datetime-defaults 2013/09/10
+)
+\@day=\count306
+\@month=\count307
+\@year=\count308
+\c@HOUR=\count309
+\c@HOURXII=\count310
+\c@MINUTE=\count311
+\c@TOHOUR=\count312
+\c@TOMINUTE=\count313
+\c@SECOND=\count314
+\currenthour=\count315
+\currentminute=\count316
+\currentsecond=\count317
+Package datetime Info: No datetime.cfg file found, using default settings on in
+put line 308.
+\@dtctr=\count318
+\dayofyear=\count319
+\dayofweek=\count320
+LaTeX Info: Redefining \today on input line 736.
+\dt@a=\toks41
+\dt@b=\toks42
+)
+(/usr/share/texlive/texmf-dist/tex/latex/ucs/ucs.sty
+Package: ucs 2013/05/11 v2.2 UCS: Unicode input support
+
+(/usr/share/texlive/texmf-dist/tex/latex/ucs/data/uni-global.def
+File: uni-global.def 2013/05/13 UCS: Unicode global data
+)
+\uc@secondtry=\count321
+\uc@combtoks=\toks43
+\uc@combtoksb=\toks44
+\uc@temptokena=\toks45
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+Package: microtype 2013/05/23 v2.5a Micro-typographical refinements (RS)
+\MT@toks=\toks46
+\MT@count=\count322
+LaTeX Info: Redefining \textls on input line 766.
+\MT@outer@kern=\dimen295
+LaTeX Info: Redefining \textmicrotypecontext on input line 1285.
+\MT@listname@count=\count323
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-xetex.def
+File: microtype-xetex.def 2013/05/23 v2.5a Definitions specific to xetex (RS)
+LaTeX Info: Redefining \lsstyle on input line 254.
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2013/05/23 v2.5a microtype main configuration file (RS)
+))
+
+******************************************************
+Stock height and width: 699.36879pt by 537.75691pt
+Top and edge trims: 0pt and 0pt
+Page height and width: 699.36879pt by 537.75691pt
+Text height and width: 555.70007pt by 381pt
+Spine and edge margins: 85.35803pt and 71.13188pt
+Upper and lower margins: 56.9055pt and 86.76321pt
+Headheight and headsep: 12pt and 19.8738pt
+Footskip: 56.9055pt
+Columnsep and columnseprule: 10pt and 0pt
+Marginparsep and marginparwidth: 7pt and 57.13188pt
+Sidecapsep and sidecapwidth: 7pt and 102pt
+Sidebarhsep and sidebarwidth: 7pt and 102pt
+Sidebarvsep and sidebartopsep: 14.5pt and 0pt
+Sidebarheight: 546.64995pt
+Sidefoothsep and sidefootwidth: 7pt and 102pt
+Sidefootvsep and sidefootheight: 14.5pt and 546.64995pt
+******************************************************
+
+(./mini-dev.aux (./Title.aux) (./Copyright.aux) (./Introduction.aux)
+(./Overview.aux) (./Specs.aux) (./Mechanical.aux
+
+LaTeX Warning: Label `fig:render' multiply defined.
+
+) (./Electrical.aux) (./Controller.aux) (./QA.aux) (./Packing.aux)
+(./Contact.aux) (./Colophon.aux))
+\openout1 = `mini-dev.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for EU1/lmr/m/n on input line 173.
+LaTeX Font Info:    ... okay on input line 173.
+LaTeX Font Info:    Checking defaults for T3/cmr/m/n on input line 173.
+LaTeX Font Info:    Try loading font information for T3+cmr on input line 173.
+ (/usr/share/texmf/tex/latex/tipa/t3cmr.fd
+File: t3cmr.fd 2001/12/31 TIPA font definitions
+)
+LaTeX Font Info:    ... okay on input line 173.
+
+ABD: EveryShipout initializing macros
+\AtBeginShipoutBox=\box83
+Package hyperref Info: Link coloring ON on input line 173.
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2012/10/27 v2.43 Cross-referencing by name of section
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/gettitlestring.sty
+Package: gettitlestring 2010/12/03 v1.4 Cleanup title references (HO)
+)
+\c@section@level=\count324
+)
+Redoing nameref's sectioning
+Redoing nameref's label
+LaTeX Info: Redefining \nameref on input line 173.
+LaTeX Info: Redefining \ref on input line 173.
+LaTeX Info: Redefining \pageref on input line 173.
+LaTeX Info: Redefining \nameref on input line 173.
+(./mini-dev.out) (./mini-dev.out)
+\@outlinefile=\write8
+\openout8 = `mini-dev.out'.
+
+.................................................
+. fontspec info: "setup-math"
+. 
+. Adjusting the maths setup (use [no-math] to avoid this).
+.................................................
+\symlegacymaths=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 173.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 173.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 173.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 173.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 173.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 173.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 173.
+LaTeX Font Info:    Redeclaring math accent \check on input line 173.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 173.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 173.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \colon on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 173.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 173.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 173.
+LaTeX Font Info:    Encoding `OT1' has changed to `EU1' for symbol font
+(Font)              `operators' in the math version `normal' on input line 173.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> EU1/lmroman12-regular.otf(0)/m/n on inp
+ut line 173.
+LaTeX Font Info:    Encoding `OT1' has changed to `EU1' for symbol font
+(Font)              `operators' in the math version `bold' on input line 173.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> EU1/lmroman12-regular.otf(0)/m/n on in
+put line 173.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  EU1/lmroman12-regular.otf(0)/m/n --> EU1/lmroman12-regu
+lar.otf(0)/m/n on input line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> EU1/lmroman12-regular.otf(0)/m/it on i
+nput line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> EU1/lmroman12-regular.otf(0)/bx/n on i
+nput line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> EU1/lmss/m/n on input line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> EU1/lmtt/m/n on input line 173.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  EU1/lmroman12-regular.otf(0)/m/n --> EU1/lmroman12-regu
+lar.otf(0)/bx/n on input line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> EU1/lmroman12-regular.otf(0)/bx/it on
+ input line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> EU1/lmss/bx/n on input line 173.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> EU1/lmtt/bx/n on input line 173.
+
+(/usr/share/texlive/texmf-dist/tex/latex/ucs/ucsencs.def
+File: ucsencs.def 2011/01/21 Fixes to fontencodings LGR, T3
+T3\textscriptg already defined.
+
+fontencoding T3 patched
+)
+LaTeX Info: Redefining \microtypecontext on input line 173.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Redefining babel's language switching commands.
+Package microtype Info: Loading generic settings for font family
+(microtype)             `lmroman12-regular.otf' (encoding: EU1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+\openout2 = `Title.aux'.
+
+ (./Title.tex
+File: ./images/lulzbot.pdf Graphic file (type QTm)
+ <use  "./images/lulzbot.pdf" >
+.................................................
+. fontspec info: "no-scripts"
+. 
+. Font Outage.ttf does not contain any OpenType `Script' information.
+.................................................
+\g__fontspec_family_Outage.ttf_int=\count325
+.................................................
+. fontspec info: "defining-font"
+. 
+. Font family 'Outage.ttf(0)' created for font 'Outage.ttf' with options
+. [Ligatures=TeX].
+. 
+. This font family consists of the following shapes:
+. 
+. * 'normal' with NFSS spec.:
+. <->"[Outage.ttf]/OT:mapping=tex-text;"
+. 
+. * 'small caps' with NFSS spec.:
+. 
+. and font adjustment code:
+. 
+.................................................
+Package microtype Info: Loading generic settings for font family
+(microtype)             `Outage.ttf' (encoding: EU1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package microtype Info: Character `\quotedblbase ' is missing
+(microtype)             in font `\EU1/Outage.ttf(0)/m/n/12'.
+(microtype)             Ignoring protrusion settings for this character.
+Package microtype Info: Character `\guilsinglright ' is missing
+(microtype)             in font `\EU1/Outage.ttf(0)/m/n/12'.
+(microtype)             Ignoring protrusion settings for this character.
+Package microtype Info: Character `\guillemotright ' is missing
+(microtype)             in font `\EU1/Outage.ttf(0)/m/n/12'.
+(microtype)             Ignoring protrusion settings for this character.
+Package microtype Info: Character `\quotedblbase ' is missing
+(microtype)             in font `\EU1/Outage.ttf(0)/m/n/25'.
+(microtype)             Ignoring protrusion settings for this character.
+Package microtype Info: Character `\guilsinglright ' is missing
+(microtype)             in font `\EU1/Outage.ttf(0)/m/n/25'.
+(microtype)             Ignoring protrusion settings for this character.
+Package microtype Info: Character `\guillemotright ' is missing
+(microtype)             in font `\EU1/Outage.ttf(0)/m/n/25'.
+(microtype)             Ignoring protrusion settings for this character.
+File: ./images/croton/Mini_Croton_2.jpg Graphic file (type QTm)
+
+<use  "./images/croton/Mini_Croton_2.jpg" >)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/se-ascii-print.def
+File: se-ascii-print.def 2011/12/02 v1.10 stringenc: Printable ASCII characters
+
+)
+[1
+
+
+
+]
+\openout2 = `Copyright.aux'.
+
+ (./Copyright.tex
+\g__fontspec_family_Montserrat-Regular.ttf_int=\count326
+.................................................
+. fontspec info: "defining-font"
+. 
+. Font family 'Montserrat-Regular.ttf(0)' created for font
+. 'Montserrat-Regular.ttf' with options [Ligatures=TeX].
+. 
+. This font family consists of the following shapes:
+. 
+. * 'normal' with NFSS spec.:
+. 
+. <->"[Montserrat-Regular.ttf]/OT:script=latn;language=DFLT;mapping=tex-text;"
+. 
+. * 'small caps' with NFSS spec.:
+. 
+. and font adjustment code:
+. 
+.................................................
+Package microtype Info: Loading generic settings for font family
+(microtype)             `Montserrat-Regular.ttf' (encoding: EU1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+
+LaTeX Font Warning: Font shape `EU1/Montserrat-Regular.ttf(0)/bx/n' undefined
+(Font)              using `EU1/Montserrat-Regular.ttf(0)/m/n' instead on input 
+line 20.
+
+LaTeX Font Info:    Try loading font information for EU1+lmtt on input line 36.
+
+(/usr/share/texlive/texmf-dist/tex/latex/euenc/eu1lmtt.fd
+File: eu1lmtt.fd 2009/10/30 v1.6 Font defs for Latin Modern
+)
+Package microtype Info: Loading generic settings for font family
+(microtype)             `lmtt' (encoding: EU1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [2
+
+
+
+])
+
+LaTeX Font Warning: Font shape `EU1/lmroman12-regular.otf(0)/bx/n' undefined
+(Font)              using `EU1/lmroman12-regular.otf(0)/m/n' instead on input l
+ine 201.
+
+(./mini-dev.toc
+
+LaTeX Font Warning: Font shape `EU1/Montserrat-Regular.ttf(0)/bx/it' undefined
+(Font)              using `EU1/Montserrat-Regular.ttf(0)/bx/n' instead on input
+ line 3.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 3.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 3.
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+
+Class memoir Warning: The material used in the headers is too large
+(14.49998pt) for the given head height (12.0pt), it is recommended to
+either increase the head height or redesign the header
+(in both cases you will find help in the memoir manual). on input line 27.
+
+
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[3
+
+])
+
+LaTeX Font Warning: Font shape `EU1/lmroman12-regular.otf(0)/m/it' undefined
+(Font)              using `EU1/lmroman12-regular.otf(0)/m/n' instead on input l
+ine 206.
+
+
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[4] (./mini-dev.lof
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[5
+
+])
+.................................................
+. fontspec info: "defining-font"
+. 
+. Font family 'lmroman12-regular.otf(1)' created for font
+. 'lmroman12-regular.otf' with options [Ligatures=TeX].
+. 
+. This font family consists of the following shapes:
+. 
+. * 'normal' with NFSS spec.:
+. <->"[lmroman12-regular.otf]/OT:script=latn;language=DFLT;mapping=tex-text;"
+. 
+. * 'small caps' with NFSS spec.:
+. 
+. and font adjustment code:
+. 
+.................................................
+
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[6]
+
+LaTeX Font Warning: Font shape `EU1/Montserrat-Regular.ttf(0)/m/it' undefined
+(Font)              using `EU1/Montserrat-Regular.ttf(0)/m/n' instead on input 
+line 235.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 235.
+
+[7
+
+]
+\openout2 = `Introduction.aux'.
+
+ (./Introduction.tex)
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[8
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 253.
+
+[9
+
+
+
+]
+\openout2 = `Overview.aux'.
+
+ (./Overview.tex
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+ <use  "./docs/pm/wbs30.pdf" >
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/wbs30.pdf" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[10
+
+]
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+ <use  "./docs/pm/wbs30.pdf"  page1>
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+ <use  "./docs/pm/wbs30.pdf"  page1>
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/wbs30.pdf"  page1>
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+ <use  "./docs/pm/wbs30.pdf"  page1>
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/wbs30.pdf"  page1> [11]
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+ <use  "./docs/pm/wbs30.pdf"  page2>
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/wbs30.pdf"  page2>
+File: ./docs/pm/wbs30.pdf Graphic file (type QTm)
+ <use  "./docs/pm/wbs30.pdf"  page2>
+[12]
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+ <use  "./docs/pm/phase-gate-schedule31.pdf" >
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf" >
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page1>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page1>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page1>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page1>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page1> [13]
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page2>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page2>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page2> [14]
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page3>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page3>
+File: ./docs/pm/phase-gate-schedule31.pdf Graphic file (type QTm)
+
+<use  "./docs/pm/phase-gate-schedule31.pdf"  page3> [15]) [16
+
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 254.
+
+[17]
+\openout2 = `Specs.aux'.
+
+ (./Specs.tex
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[18
+
+])
+
+LaTeX Font Warning: Font shape `EU1/lmroman12-regular.otf(0)/m/sc' undefined
+(Font)              using `EU1/lmroman12-regular.otf(0)/m/n' instead on input l
+ine 254.
+
+
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[19] [20
+
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 255.
+
+[21]
+\openout2 = `Mechanical.aux'.
+
+ (./Mechanical.tex
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf" >
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[22
+
+]
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf"  page1>
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf"  page1>
+File: ./docs/bom.pdf Graphic file (type QTm)
+
+<use  "./docs/bom.pdf"  page1>
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf"  page1>
+File: ./docs/bom.pdf Graphic file (type QTm)
+
+<use  "./docs/bom.pdf"  page1> [23]
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf"  page2>
+File: ./docs/bom.pdf Graphic file (type QTm)
+
+<use  "./docs/bom.pdf"  page2>
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf"  page2> [24]
+File: ./docs/bom.pdf Graphic file (type QTm)
+
+<use  "./docs/bom.pdf"  page3>
+File: ./docs/bom.pdf Graphic file (type QTm)
+ <use  "./docs/bom.pdf"  page3>
+File: ./docs/bom.pdf Graphic file (type QTm)
+
+<use  "./docs/bom.pdf"  page3> [25]
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0056rC.pdf" >
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[26]
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0056rC.pdf"  page1>
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page1>
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page1>
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page1>
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page1> [27]
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page2>
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page2>
+File: ./drawings/PP-FP0056rC.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0056rC.pdf"  page2> [28]
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf" >
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0051rA.pdf" >
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page1>
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page1>
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page1>
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page1>
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page1> [29]
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page2>
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page2>
+File: ./drawings/PP-FP0051rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0051rA.pdf"  page2> [30]
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf" >
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0053rA.pdf" >
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page1>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page1>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page1>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page1>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page1> [31]
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page2>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page2>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page2> [32]
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page3>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page3>
+File: ./drawings/PP-FP0053rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0053rA.pdf"  page3> [33]
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf" >
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0055rB.pdf" >
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page1>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page1>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page1>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page1>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page1> [34]
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page2>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page2>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page2> [35]
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page3>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page3>
+File: ./drawings/PP-FP0055rB.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0055rB.pdf"  page3> [36]
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf" >
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0052rA.pdf" >
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page1>
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page1>
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page1>
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page1>
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page1> [37]
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page2>
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page2>
+File: ./drawings/PP-FP0052rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0052rA.pdf"  page2> [38]
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0054rA.pdf" >
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+ <use  "./drawings/PP-FP0054rA.pdf" >
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0054rA.pdf"  page1>
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0054rA.pdf"  page1>
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0054rA.pdf"  page1>
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0054rA.pdf"  page1>
+File: ./drawings/PP-FP0054rA.pdf Graphic file (type QTm)
+
+<use  "./drawings/PP-FP0054rA.pdf"  page1> [39]
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+
+<use  "./drawings/driverod10mm.pdf" >
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+ <use  "./drawings/driverod10mm.pdf" >
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+
+<use  "./drawings/driverod10mm.pdf"  page1>
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+
+<use  "./drawings/driverod10mm.pdf"  page1>
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+
+<use  "./drawings/driverod10mm.pdf"  page1>
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+
+<use  "./drawings/driverod10mm.pdf"  page1>
+File: ./drawings/driverod10mm.pdf Graphic file (type QTm)
+
+<use  "./drawings/driverod10mm.pdf"  page1> [40]
+File: STL/bedcorner.stl.png Graphic file (type QTm)
+
+<use  "STL/bedcorner.stl.png" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[41]
+
+LaTeX Font Warning: Font shape `EU1/lmroman12-regular.otf(0)/m/sl' undefined
+(Font)              using `EU1/lmroman12-regular.otf(0)/m/n' instead on input l
+ine 48.
+
+
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[42]
+File: STL/extruderbody.stl.png Graphic file (type QTm)
+ <use  "STL/extruderbody.stl.png" >
+File: STL/extruderlatch.stl.png Graphic file (type QTm)
+ <use  "STL/extruderlatch.stl.png" >
+File: STL/idler.stl.png Graphic file (type QTm)
+
+<use  "STL/idler.stl.png" >
+File: STL/extrudermount.stl.png Graphic file (type QTm)
+ <use  "STL/extrudermount.stl.png" >
+File: STL/fanmount.stl.png Graphic file (type QTm)
+
+<use  "STL/fanmount.stl.png" >
+File: STL/gearlarge.stl.png Graphic file (type QTm)
+ <use  "STL/gearlarge.stl.png" >
+File: STL/gearsmall.stl.png Graphic file (type QTm)
+
+<use  "STL/gearsmall.stl.png" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[43
+
+]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[44]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[45]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[46]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[47]
+File: STL/spoolarm.stl.png Graphic file (type QTm)
+ <use  "STL/spoolarm.stl.png" >
+File: STL/spoolhinge.stl.png Graphic file (type QTm)
+ <use  "STL/spoolhinge.stl.png" >
+File: STL/spoolmount.stl.png Graphic file (type QTm)
+
+<use  "STL/spoolmount.stl.png" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[48
+
+]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[49]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[50]
+File: STL/doublebearingholder.stl.png Graphic file (type QTm)
+ <use  "STL/doublebearingholder.stl.png" >
+File: STL/xcarriagecover.stl.png Graphic file (type QTm)
+
+<use  "STL/xcarriagecover.stl.png" >
+File: STL/xcarriage.stl.png Graphic file (type QTm)
+ <use  "STL/xcarriage.stl.png" >
+File: STL/xendidler.stl.png Graphic file (type QTm)
+
+<use  "STL/xendidler.stl.png" >
+File: STL/xendmotor.stl.png Graphic file (type QTm)
+ <use  "STL/xendmotor.stl.png" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[51
+
+]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[52]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[53]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[54]
+File: STL/yendidler.stl.png Graphic file (type QTm)
+ <use  "STL/yendidler.stl.png" >
+File: STL/yendrodmount.stl.png Graphic file (type QTm)
+ <use  "STL/yendrodmount.stl.png" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[55
+
+]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[56]
+File: STL/lowrelief.stl.png Graphic file (type QTm)
+ <use  "STL/lowrelief.stl.png" >
+File: STL/lowzleft.stl.png Graphic file (type QTm)
+ <use  "STL/lowzleft.stl.png" >
+File: STL/lowzright.stl.png Graphic file (type QTm)
+
+<use  "STL/lowzright.stl.png" >
+File: STL/upzleft.stl.png Graphic file (type QTm)
+ <use  "STL/upzleft.stl.png" >
+File: STL/upzright.stl.png Graphic file (type QTm)
+
+<use  "STL/upzright.stl.png" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[57
+
+]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[58]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[59]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[60]
+File: STL/handlebar.stl.png Graphic file (type QTm)
+ <use  "STL/handlebar.stl.png" >
+File: STL/reliefmount.stl.png Graphic file (type QTm)
+ <use  "STL/reliefmount.stl.png" >
+File: STL/upperbearingholder.stl.png Graphic file (type QTm)
+
+<use  "STL/upperbearingholder.stl.png" >
+File: STL/wipermount.stl.png Graphic file (type QTm)
+ <use  "STL/wipermount.stl.png" >
+File: STL/beltmount.stl.png Graphic file (type QTm)
+
+<use  "STL/beltmount.stl.png" >)
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[61
+
+]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[62]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[63]
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[64]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 256.
+
+[65
+
+
+]
+\openout2 = `Electrical.aux'.
+
+ (./Electrical.tex
+
+! Package pdfpages Error: Cannot find file `camellia_elec_layout.pdf'.
+
+See the pdfpages package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...spectratio=true]{camellia_elec_layout.pdf}
+                                                  
+This error message was generated by an \errmessage
+command, so I can't give any explicit help.
+Pretend that you're Hercule Poirot: Examine all clues,
+and deduce the truth by order and method.
+
+! Undefined control sequence.
+\AM@checklast ...pii \\ \@tempcntb =\AM@pagecount 
+                                                  \relax \ifAM@DVIoutput \if...
+l.15 ...spectratio=true]{camellia_elec_layout.pdf}
+                                                  
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Missing number, treated as zero.
+<to be read again> 
+                   \relax 
+l.15 ...spectratio=true]{camellia_elec_layout.pdf}
+                                                  
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+Runaway argument?
+\expandafter \AM@setphantomdoc \AM@doclist ,\END \ifthenelse {\boolean \ETC.
+! Paragraph ended before \AM@gobble was complete.
+<to be read again> 
+                   \par 
+l.16 
+     
+I suspect you've forgotten a `}', causing me to apply this
+control sequence to too much text. How can we recover?
+My plan is to forget the whole thing and hope for the best.
+
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+<use  "./docs/wire-harness-list.pdf" >
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+ <use  "./docs/wire-harness-list.pdf" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[66
+
+]
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+ <use  "./docs/wire-harness-list.pdf"  page1>
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+
+<use  "./docs/wire-harness-list.pdf"  page1>
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+
+<use  "./docs/wire-harness-list.pdf"  page1>
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+
+<use  "./docs/wire-harness-list.pdf"  page1>
+File: ./docs/wire-harness-list.pdf Graphic file (type QTm)
+
+<use  "./docs/wire-harness-list.pdf"  page1> [67])
+! Extra }, or forgotten \endgroup.
+\chapterconf ...}{\chapterheader } {\include {#1}}
+                                                   
+l.256 ...trical}{Electrical}{Power Supply, wiring}
+                                                  
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+[68
+
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 257.
+
+[69]
+\openout2 = `Controller.aux'.
+
+ (./Controller.tex)
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[70
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 258.
+
+[71
+
+
+]
+\openout2 = `QA.aux'.
+
+ (./QA.tex
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf" >
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[72
+
+]
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf"  page1>
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf"  page1>
+File: ./docs/qa.pdf Graphic file (type QTm)
+
+<use  "./docs/qa.pdf"  page1>
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf"  page1>
+File: ./docs/qa.pdf Graphic file (type QTm)
+
+<use  "./docs/qa.pdf"  page1> [73]
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf"  page2>
+File: ./docs/qa.pdf Graphic file (type QTm)
+
+<use  "./docs/qa.pdf"  page2>
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf"  page2> [74]
+File: ./docs/qa.pdf Graphic file (type QTm)
+
+<use  "./docs/qa.pdf"  page3>
+File: ./docs/qa.pdf Graphic file (type QTm)
+ <use  "./docs/qa.pdf"  page3>
+File: ./docs/qa.pdf Graphic file (type QTm)
+
+<use  "./docs/qa.pdf"  page3> [75]) [76
+
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 259.
+
+[77]
+\openout2 = `Packing.aux'.
+
+ (./Packing.tex
+
+! Package ifthen Error: You can only set a boolean to `true' or `false'.
+
+See the ifthen package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.16 ...r=true,keepaspectratio=true]{packlist.pdf}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+File: ./docs/packlist.pdf Graphic file (type QTm)
+<use  "./docs/packlist.pdf" >
+File: ./docs/packlist.pdf Graphic file (type QTm)
+ <use  "./docs/packlist.pdf" >
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[78
+
+]
+File: ./docs/packlist.pdf Graphic file (type QTm)
+ <use  "./docs/packlist.pdf"  page1>
+File: ./docs/packlist.pdf Graphic file (type QTm)
+ <use  "./docs/packlist.pdf"  page1>
+File: ./docs/packlist.pdf Graphic file (type QTm)
+
+<use  "./docs/packlist.pdf"  page1>
+File: ./docs/packlist.pdf Graphic file (type QTm)
+ <use  "./docs/packlist.pdf"  page1>
+File: ./docs/packlist.pdf Graphic file (type QTm)
+
+<use  "./docs/packlist.pdf"  page1> [79]) [80
+
+
+]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\\' on input line 260.
+
+[81]
+\openout2 = `Contact.aux'.
+
+ (./Contact.tex)
+Overfull \vbox (2.49998pt too high) has occurred while \output is active []
+
+
+[82
+
+]
+No file mini-dev.ind.
+No file mini-dev.gls.
+[83
+
+
+
+
+]
+\openout2 = `Colophon.aux'.
+
+ (./Colophon.tex
+File: ./images/ao.pdf Graphic file (type QTm)
+ <use  "./images/ao.pdf" >) [84
+
+]
+
+Class memoir Warning: The material used in the headers is too large
+(14.49998pt) for the given head height (12.0pt), it is recommended to
+either increase the head height or redesign the header
+(in both cases you will find help in the memoir manual). on input line 297.
+
+\tf@toc=\write9
+\openout9 = `mini-dev.toc'.
+
+\tf@lof=\write10
+\openout10 = `mini-dev.lof'.
+
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 297.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 297.
+(./mini-dev.aux (./Title.aux) (./Copyright.aux) (./Introduction.aux)
+(./Overview.aux) (./Specs.aux) (./Mechanical.aux) (./Electrical.aux)
+(./Controller.aux) (./QA.aux) (./Packing.aux) (./Contact.aux) (./Colophon.aux))
+Package atveryend Info: Empty hook `AtVeryEndDocument' on input line 297.
+Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 297.
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 297.
+ )
+(\end occurred inside a group at level 2)
+
+### semi simple group (level 2) entered at line 15 (\begingroup)
+### simple group (level 1) entered at line 256 ({)
+### bottom level
+(\end occurred when \ifnum on line 256 was incomplete) 
+Here is how much of TeX's memory you used:
+ 40966 strings out of 495615
+ 809928 string characters out of 6186762
+ 937772 words of memory out of 5000000
+ 43362 multiletter control sequences out of 15000+600000
+ 7366 words of font info for 54 fonts, out of 8000000 for 9000
+ 36 hyphenation exceptions out of 8191
+ 60i,18n,78p,10427b,834s stack positions out of 5000i,500n,10000p,200000b,80000s
+
+Output written on mini-dev.pdf (84 pages).

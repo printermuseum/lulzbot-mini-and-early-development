@@ -1,0 +1,3 @@
+x-end motor mount for the LulzBot Mini desktop 3D printer is licensed under GPLv3 by Aleph Objects, Inc.
+
+Learn more at http://gplv3.fsf.org/

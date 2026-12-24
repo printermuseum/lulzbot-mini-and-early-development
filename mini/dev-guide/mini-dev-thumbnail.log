@@ -1,0 +1,856 @@
+This is XeTeX, Version 3.14159265-2.6-0.99992 (TeX Live 2015/dev/Debian) (preloaded format=xelatex 2014.11.18)  26 NOV 2014 10:25
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**mini-dev-thumbnail.tex
+(./mini-dev-thumbnail.tex
+LaTeX2e <2014/05/01>
+Babel <3.9l> and hyphenation patterns for 4 languages loaded.
+(/usr/share/texlive/texmf-dist/tex/latex/base/minimal.cls
+Document Class: minimal 2001/05/25 Standard LaTeX minimal class
+) (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2010/09/12 v5.6 Page Geometry
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2014/05/08 v1.15 key=value parser (DPC)
+\KV@toks@=\toks14
+)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ifpdf.sty
+Package: ifpdf 2011/01/30 v2.3 Provides the ifpdf switch (HO)
+Package ifpdf Info: pdfTeX in PDF mode is not detected.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ifvtex.sty
+Package: ifvtex 2010/03/01 v1.5 Detect VTeX and its facilities (HO)
+Package ifvtex Info: VTeX not detected.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/ifxetex/ifxetex.sty
+Package: ifxetex 2010/09/12 v0.6 Provides ifxetex conditional
+)
+\Gm@cnth=\count80
+\Gm@cntv=\count81
+\c@Gm@tempcnt=\count82
+\Gm@bindingoffset=\dimen102
+\Gm@wd@mp=\dimen103
+\Gm@odd@mp=\dimen104
+\Gm@even@mp=\dimen105
+\Gm@layoutwidth=\dimen106
+\Gm@layoutheight=\dimen107
+\Gm@layouthoffset=\dimen108
+\Gm@layoutvoffset=\dimen109
+\Gm@dimlist=\toks15
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+Package: pdfpages 2013/08/25 v0.4v Insert pages of external PDF documents (AM)
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2001/05/26 v1.1c Standard LaTeX ifthen package (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2007/08/22 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count83
+\calc@Bcount=\count84
+\calc@Adimen=\dimen110
+\calc@Bdimen=\dimen111
+\calc@Askip=\skip41
+\calc@Bskip=\skip42
+LaTeX Info: Redefining \setlength on input line 75.
+LaTeX Info: Redefining \addtolength on input line 76.
+\calc@Ccount=\count85
+\calc@Cskip=\skip43
+)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2013/10/06 v2.0d eso-pic (RN)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/atbegshi.sty
+Package: atbegshi 2011/10/05 v1.16 At begin shipout hook (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/infwarerr.sty
+Package: infwarerr 2010/04/08 v1.3 Providing info/warning/error messages (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ltxcmds.sty
+Package: ltxcmds 2011/11/09 v1.22 LaTeX kernel commands for general use (HO)
+))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2007/01/21 v2.11 LaTeX color extensions (UK)
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/color.cfg
+File: color.cfg 2007/01/18 v1.5 color configuration of teTeX/TeXLive
+)
+Package xcolor Info: Driver file: xetex.def on input line 225.
+
+(/usr/share/texlive/texmf-dist/tex/xelatex/xetex-def/xetex.def
+File: xetex.def 2014/07/25 v4.03 LaTeX color/graphics driver for XeTeX (RRM/JK)
+
+)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1337.
+Package xcolor Info: Model `RGB' extended on input line 1353.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1355.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1356.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1357.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1358.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1359.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1360.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2014/04/25 v1.0g Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2009/02/05 v1.0o Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 1999/03/16 v1.09 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/graphics.cfg
+File: graphics.cfg 2010/04/23 v1.9 graphics configuration of TeX Live
+)
+Package graphics Info: Driver file: xetex.def on input line 91.
+)
+\Gin@req@height=\dimen112
+\Gin@req@width=\dimen113
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pdfpages/ppxetex.def
+File: ppxetex.def 2013/08/25 v0.4v Pdfpages driver for XeTeX (AM)
+)
+\AM@pagebox=\box26
+\AM@toc@title=\toks16
+\c@AM@survey=\count86
+\AM@templatesizebox=\box27
+)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/pdflscape.sty
+Package: pdflscape 2008/08/11 v0.10 Display of landscape pages in PDF (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2000/10/22 v3.01 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
+
+)
+(/usr/share/texlive/texmf-dist/tex/generic/thumbpdf/thumbpdf.sty
+Package: thumbpdf 2014/07/15 v3.16 Inclusion of thumbnails (HO)
+
+
+Package thumbpdf Warning: Missing driver name.
+
+) (./mini-dev-thumbnail.aux)
+\openout1 = `mini-dev-thumbnail.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 18.
+LaTeX Font Info:    ... okay on input line 18.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(78.0524pt, 455.29901pt, 117.0786pt)
+* v-part:(T,H,B)=(104.06982pt, 607.06525pt, 156.1048pt)
+* \paperwidth=650.43001pt
+* \paperheight=867.23987pt
+* \textwidth=455.29901pt
+* \textheight=607.06525pt
+* \oddsidemargin=5.78241pt
+* \evensidemargin=44.80861pt
+* \topmargin=31.79984pt
+* \headheight=0.0pt
+* \headsep=0.0pt
+* \topskip=10.0pt
+* \footskip=0.0pt
+* \marginparwidth=0.0pt
+* \marginparsep=0.0pt
+* \columnsep=0.0pt
+* \skip\footins=12.0pt plus 4.0pt minus 4.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\AtBeginShipoutBox=\box28
+File: mini-dev.pdf Graphic file (type QTm)
+<use  "mini-dev.pdf" >
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf" >
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf" >
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page2>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page2>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page3>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page3>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page4>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page4>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page5>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page5>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page6>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page6>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page7>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page7>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page2>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page3>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page4>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page5>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page6>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page7> [1]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page8>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page8>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page9>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page9>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page10>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page10>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page11>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page11>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page12>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page12>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page13>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page13>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page14>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page14>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page15>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page15>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page8>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page9>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page10>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page11>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page12>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page13>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page14>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page15> [2]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page16>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page16>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page17>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page17>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page18>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page18>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page19>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page19>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page20>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page20>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page21>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page21>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page22>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page22>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page23>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page23>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page16>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page17>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page18>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page19>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page20>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page21>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page22>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page23> [3]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page24>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page24>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page25>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page25>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page26>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page26>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page27>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page27>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page28>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page28>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page29>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page29>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page30>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page30>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page31>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page31>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page24>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page25>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page26>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page27>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page28>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page29>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page30>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page31> [4]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page32>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page32>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page33>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page33>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page34>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page34>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page35>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page35>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page36>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page36>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page37>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page37>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page38>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page38>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page39>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page39>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page32>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page33>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page34>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page35>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page36>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page37>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page38>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page39> [5]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page40>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page40>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page41>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page41>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page42>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page42>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page43>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page43>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page44>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page44>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page45>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page45>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page46>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page46>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page47>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page47>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page40>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page41>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page42>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page43>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page44>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page45>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page46>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page47> [6]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page48>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page48>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page49>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page49>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page50>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page50>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page51>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page51>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page52>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page52>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page53>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page53>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page54>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page54>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page55>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page55>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page48>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page49>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page50>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page51>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page52>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page53>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page54>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page55> [7]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page56>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page56>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page57>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page57>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page58>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page58>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page59>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page59>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page60>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page60>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page61>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page61>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page62>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page62>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page63>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page63>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page56>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page57>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page58>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page59>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page60>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page61>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page62>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page63> [8]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page64>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page64>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page65>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page65>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page66>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page66>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page67>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page67>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page68>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page68>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page69>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page69>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page70>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page70>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page71>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page71>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page64>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page65>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page66>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page67>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page68>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page69>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page70>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page71> [9]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page72>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page72>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page73>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page73>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page74>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page74>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page75>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page75>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page76>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page76>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page77>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page77>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page78>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page78>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page79>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page79>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page72>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page73>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page74>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page75>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page76>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page77>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page78>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page79> [10]
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page80>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page80>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page81>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page81>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page82>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page82>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page83>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page83>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page84>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page84>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page1>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page80>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page81>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page82>
+File: mini-dev.pdf Graphic file (type QTm)
+
+<use  "mini-dev.pdf"  page83>
+File: mini-dev.pdf Graphic file (type QTm)
+ <use  "mini-dev.pdf"  page84> [11]
+(./mini-dev-thumbnail.aux) ) 
+Here is how much of TeX's memory you used:
+ 2331 strings out of 495615
+ 33482 string characters out of 6186762
+ 97886 words of memory out of 5000000
+ 5543 multiletter control sequences out of 15000+600000
+ 3640 words of font info for 14 fonts, out of 8000000 for 9000
+ 36 hyphenation exceptions out of 8191
+ 39i,18n,42p,257b,430s stack positions out of 5000i,500n,10000p,200000b,80000s
+
+Output written on mini-dev-thumbnail.pdf (11 pages).

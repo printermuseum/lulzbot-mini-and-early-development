@@ -1,0 +1,15 @@
+Cura 14.09-1.09, 2014-11-17
+---------------------------
+-Swapped extrusion +/- in the Pronterface UI graphic
+-Mini quick print settings for PLA now cools to 50C after the print finishes
+-The view mode graphic is now separated from the Normal button selection as the view mode graphic was being used for both buttons.
+-Changed Debian .desktop categories
+-Possible fix for some of the xsession errors seen on Debian but needs further testing
+-Now building 32 bit packages for Debian
+
+Cura 14.09-1.08, 2014-11-13
+---------------------------
+-Brim on/off setting for quick print settings including settings for Mini and TAZ
+-Support quick print setting now works for TAZ
+-Mini firmware is now included and can be uploaded using the Install Default Firmware top menu option
+-Rambo drivers are now included in the driver install in the Windows package

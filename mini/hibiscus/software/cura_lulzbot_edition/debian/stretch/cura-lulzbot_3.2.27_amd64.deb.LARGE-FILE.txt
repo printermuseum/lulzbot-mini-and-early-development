@@ -1,0 +1,4 @@
+This file is too large for a GitHub repo (122 MB).
+Download: https://github.com/printermuseum/lulzbot/releases/tag/large-files
+File name there: a95c7536-cura-lulzbot_3.2.27_amd64.deb
+sha256: a95c753662b82dff58c1f817d05adb32371c09b37adccf99d3c7e671475d833f

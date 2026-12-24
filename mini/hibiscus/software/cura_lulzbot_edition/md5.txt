@@ -1,0 +1,2 @@
+d32498e46926179c8e9f6b25fd4bc4ff  cura-lulzbot_3.2.23.dmg
+cd01d66f1453bb622e4ec0bef661d41a  cura-lulzbot_3.2.23_win32.exe
