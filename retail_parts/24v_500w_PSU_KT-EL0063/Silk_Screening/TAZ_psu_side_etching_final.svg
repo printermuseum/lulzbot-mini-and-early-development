@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="294mm"
+   height="46mm"
+   viewBox="0 0 1041.7323 162.99213"
+   id="svg4225"
+   version="1.1"
+   inkscape:version="0.91 r"
+   sodipodi:docname="TAZ_psu_side_etching_final.svg">
+  <defs
+     id="defs4227">
+    <clipPath
+       id="clipPath8183"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path8185"
+         d="M 0,397.859 0,0 l 474.809,0 0,397.859 -474.809,0 z" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="155.35664"
+     inkscape:cy="199.17702"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:showpageshadow="false"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:window-width="1879"
+     inkscape:window-height="1022"
+     inkscape:window-x="41"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1">
+    <sodipodi:guide
+       position="194.89631,548.82852"
+       orientation="1,0"
+       id="guide4775" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata4230">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-889.37008)">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:24.19280434px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="344.73145"
+       y="947.50452"
+       id="text3431"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3433"
+         x="344.73145"
+         y="947.50452"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.875px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:center;text-anchor:middle">500W POWER SUPPLY</tspan><tspan
+         sodipodi:role="line"
+         x="344.73145"
+         y="962.34827"
+         id="tspan3435"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.875px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:center;text-anchor:middle">P/N: EL-PS0029</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:19.11323357px;line-height:125%;font-family:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="194.61378"
+       y="947.38275"
+       id="text4144"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4146"
+         x="194.61378"
+         y="947.38275"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.875px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1">INPUT:</tspan><tspan
+         sodipodi:role="line"
+         x="194.61378"
+         y="960.38135"
+         id="tspan4148"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1">100-240VAC</tspan><tspan
+         sodipodi:role="line"
+         x="194.61378"
+         y="972.88135"
+         id="tspan4150"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1">50/60Hz, 5.9A</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text4184"
+       y="987.97296"
+       x="194.57472"
+       style="font-style:normal;font-weight:normal;font-size:10px;line-height:125%;font-family:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.875px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1"
+         y="987.97296"
+         x="194.57472"
+         id="tspan4186"
+         sodipodi:role="line">OUTPUT:</tspan><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans Bold';text-align:start;text-anchor:start;fill:#000000;fill-opacity:1"
+         y="1000.9716"
+         x="194.57472"
+         sodipodi:role="line"
+         id="tspan8258">24V DC, 21A</tspan><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;text-anchor:start;fill:#000000;fill-opacity:1"
+         id="tspan4190"
+         y="1013.4716"
+         x="194.57472"
+         sodipodi:role="line" /></text>
+    <g
+       style="fill:#000000;fill-opacity:1"
+       transform="matrix(0.04210452,0,0,-0.04210452,353.10119,1002.5194)"
+       inkscape:label="ink_ext_XXXXXX"
+       id="g7557">
+      <g
+         style="fill:#000000;fill-opacity:1"
+         transform="scale(0.1,0.1)"
+         id="g7559">
+        <path
+           inkscape:connector-curvature="0"
+           id="path7561"
+           style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="m 8400,14.8008 0,906.5002 C 8302,907.199 8201.9,900 8100,900 7094.6,900 6254.3,1606.4 6048.3,2550 l 1751.7,0 0,900 -1751.7,0 c 206,943.6 1046.3,1650 2051.7,1650 101.9,0 202,-7.2 300,-21.2 l 0,906.4 C 8301.3,5995 8201.3,6000 8100,6000 6443.1,6000 5100,4656.9 5100,3000 5100,1343.1 6443.1,0 8100,0 c 101.3,0 201.3,5 300,14.8008" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path7563"
+           style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           d="M 0,3000 C 0,1343.1 1343.1,0 3000,0 c 108.1,0 214.9,5.69922 320,16.8008 l 0,907.3982 C 3215.7,908.199 3108.8,900 3000,900 1840.2,900 900,1840.2 900,3000 c 0,1159.8 940.2,2100 2100,2100 108.8,0 215.7,-8.2 320,-24.2 l 0,907.4 C 3214.9,5994.3 3108.1,6000 3000,6000 1343.1,6000 0,4656.9 0,3000" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.63448213,0,0,-0.63448213,303.1593,1002.5194)"
+       inkscape:label="ink_ext_XXXXXX"
+       id="g8175"
+       style="fill:#000000;fill-opacity:1">
+      <g
+         transform="scale(0.1,0.1)"
+         id="g8177"
+         style="fill:#000000;fill-opacity:1">
+        <g
+           id="g8179"
+           style="fill:#000000;fill-opacity:1">
+          <g
+             clip-path="url(#clipPath8183)"
+             id="g8181"
+             style="fill:#000000;fill-opacity:1">
+            <path
+               inkscape:connector-curvature="0"
+               id="path8187"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               d="m 423.598,88.6719 c -28.282,-28.25 -67.129,-45.6563 -110.235,-45.6563 -43.144,0 -81.976,17.4063 -110.258,45.6563 -28.25,28.2811 -45.664,67.1371 -45.664,110.2501 0,43.133 17.414,81.957 45.664,110.254 28.282,28.234 67.114,45.664 110.258,45.664 43.106,0 81.953,-17.43 110.235,-45.664 6.054,-6.082 11.601,-12.672 16.601,-19.656 l 34.61,25.535 C 438.695,365.18 379.848,397.832 313.363,397.859 210.676,397.832 126.223,320.074 115.566,220.211 l -75.566,0 0,130.137 94.148,0 34.043,42.57 -146.9527,0 L 0,392.918 0,5.82812 40,35.0781 l 0,142.5509 75.566,0 C 126.223,77.7812 210.676,0.0078125 313.363,0 379.848,0 438.695,32.6641 474.809,82.8008 l -34.61,25.5392 c -5,-6.985 -10.547,-13.5822 -16.601,-19.6681" />
+            <path
+               inkscape:connector-curvature="0"
+               id="path8189"
+               style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+               d="m 313.363,270.336 c 24.395,-0.063 45.918,-12.328 58.789,-31.02 l 34.649,25.563 c -20.703,29.305 -54.844,48.445 -93.438,48.461 -63.203,-0.016 -114.41,-51.215 -114.41,-114.418 0,-63.192 51.207,-114.3829 114.41,-114.4025 38.594,0 72.735,19.1605 93.438,48.4575 l -34.649,25.57 c -12.871,-18.711 -34.394,-30.957 -58.789,-31.02 -39.433,0.078 -71.343,31.977 -71.398,71.395 0.055,39.433 31.965,71.336 71.398,71.414" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <rect
+       style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.38;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+       id="rect8260-1"
+       width="62.398758"
+       height="1.4142134"
+       x="194.9214"
+       y="975.41064" />
+  </g>
+</svg>

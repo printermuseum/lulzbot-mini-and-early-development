@@ -1,0 +1,386 @@
+/etc/gdm3/Xsession: Beginning session setup...
+localuser:aleph being added to access control list
+openConnection: connect: No such file or directory
+cannot connect to brltty at :0
+/usr/bin/startxfce4: X server already running on display :0
+ssh-agent is already running
+xfdesktop[2961]: starting up
+[calBackendLoader] Using libical backend at /usr/lib/icedove/extensions/{e2fda1a4-762b-4020-b5ad-a41df1933103}/components/libical.manifest
++ sshfs aleph@j:/home/shared /home/aleph/shared-j/
+xfce4-settings-helper: Another instance is already running. Leaving...
+read: Connection reset by peer
+Initializing tracker-store...
+Tracker-Message: Setting up monitor for changes to config file:'/home/aleph/.config/tracker/tracker-store.cfg'
+Tracker-Message: Setting up monitor for changes to config file:'/home/aleph/.config/tracker/tracker-store.cfg'
+Starting log:
+  File:'/home/aleph/.local/share/tracker/tracker-store.log'
+env: xfce4-notifyd: No such file or directory
+Initializing tracker-miner-fs...
+Warning: unrecognized command line flag -sm-config-prefix
+Warning: unrecognized command line flag -sm-client-id
+Tracker-Message: Setting up monitor for changes to config file:'/home/aleph/.config/tracker/tracker-miner-fs.cfg'
+Starting log:
+  File:'/home/aleph/.local/share/tracker/tracker-miner-fs.log'
+** Message: applet now removed from the notification area
+** Message: applet now embedded in the notification area
+[3585:3585:1125/093849:ERROR:sandbox_linux.cc(308)] InitializeSandbox() called with multiple threads in process gpu-process
+[3555:3579:1125/093849:ERROR:cookie_monster.cc(1646)] Found 1 duplicate cookies for host='lulzbot.com', with {name='_pk_ses.2.0dd7', domain='forum.lulzbot.com', path='/'}
+load preferences from /home/aleph/.cura/14.09/preferences.ini
+Failed to listen on port: 49674
+Listening for engine communications on 49675
+Running: /usr/share/cura/CuraEngine -v -p -s initialSpeedupLayers=4 -s minimalFeedrate=10 -s preSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added before the T(n)
+ -s supportXYDistance=700 -s insetXSpeed=80 -s retractionZHop=0 -s extruderOffset[3].X=0 -s extruderOffset[3].Y=0 -s postSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added after the T(n)
+ -s retractionSpeed=25 -s filamentFlow=100 -s infillOverlap=15 -s inset0Speed=60 -s coolHeadLift=0 -s extrusionWidth=350 -s upSkinCount=5 -s initialLayerSpeed=30 -s minimalLayerTime=15 -s infillSpeed=100 -s supportExtruder=-1 -s fanSpeedMax=0 -s supportType=1 -s enableCombing=1 -s fanSpeedMin=0 -s supportZDistance=150 -s supportEverywhere=0 -s filamentDiameter=2850 -s initialLayerThickness=300 -s supportAngle=-1 -s fanFullOnLayerNr=2 -s extruderOffset[1].X=0 -s extruderOffset[1].Y=21600 -s layerThickness=210 -s endCode=M400
+M104 S0                                        ; Hotend off
+M140 S0                                        ;heated bed heater off (if you have it)
+M107                                             ; fans off
+G91                                                ;relative positioning
+G1 E-1 F300                                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure
+G1 Z+0.5 E-5 X-20 Y-20 F3000    ;move Z up a bit and retract filament even more
+M84                                                 ;steppers off
+G90                                                 ;absolute positioning
+;CURA_PROFILE_STRING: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
+ -s minimalExtrusionBeforeRetraction=20 -s retractionMinimalDistance=1500 -s skirtMinLength=150000 -s objectSink=0 -s retractionAmount=1500 -s skirtLineCount=1 -s startCode=;Sliced at: Tue 25-11-2014 10:15:13
+;Basic settings: Layer height: 0.21 Walls: 1.05 Fill: 5
+;Print time: #P_TIME#
+;Filament used: #F_AMNT#m #F_WGHT#g
+;Filament cost: #F_COST#
+;M190 S0 ;Uncomment to add your own bed temperature line
+;M109 S0 ;Uncomment to add your own temperature line
+G21        ;metric values
+G90        ;absolute positioning
+M82        ;set extruder to absolute mode
+M107       ;start with the fan off
+G28 X0 Y0  ;move X/Y to min endstops
+G28 Z0     ;move Z to min endstops
+G1 Z15.0 F10500 ;move the platform down 15mm
+G92 E0                  ;zero the extruded length
+G1 F200 E0              ;extrude 3mm of feed stock
+G92 E0                  ;zero the extruded length again
+G1 F10500
+M203 X192 Y208 Z3 ;speed limits
+;Put printing message on LCD screen
+M117 MediTAZ at work...
+ -s skirtDistance=3000 -s extruderOffset[2].Y=0 -s extruderOffset[2].X=0 -s printSpeed=100 -s fixHorrible=1 -s layer0extrusionWidth=437 -s moveSpeed=175 -s supportLineDistance=2333 -s retractionAmountExtruderSwitch=16500 -s sparseInfillLineDistance=7000 -s insetCount=3 -s downSkinCount=5 -s multiVolumeOverlap=150 -g 49675 -s posx=149000 -s posy=137500 $
+Cura_SteamEngine version DEV
+Copyright (C) 2014 David Braam
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <http://www.gnu.org/licenses/>.
+Default config 'default.cfg' not used
+Reading mesh from socket with 160230 vertexes
+Loaded from disk in 0.031s
+Analyzing and optimizing model...
+Face counts: 53410 -> 53168 99.5%
+Vertex counts: 160230 -> 26580 16.6%
+Size: 94.770000 108.806000 130.007000
+vMin: 101.615000 83.097000 0.000000
+vMax: 196.385000 191.903000 130.007000
+vMin: -47.385000 -54.403000 0.000000
+vMax: 47.385000 54.403000 130.007000
+Matrix: 1.000000 0.000000 0.000000
+Matrix: 0.000000 1.000000 0.000000
+Matrix: 0.000000 0.000000 1.000000
+Optimize model 0.105s
+Slicing model...
+Layer count: 619
+Sliced model in 0.255s
+Generating support map...
+Generating layer parts...
+Generated layer parts in 0.086s
+Generated inset in 1.231s
+Running: /usr/share/cura/CuraEngine -v -p -s initialSpeedupLayers=4 -s minimalFeedrate=10 -s preSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added before the T(n)
+ -s supportXYDistance=700 -s insetXSpeed=80 -s retractionZHop=0 -s extruderOffset[3].X=0 -s extruderOffset[3].Y=0 -s postSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added after the T(n)
+ -s retractionSpeed=25 -s filamentFlow=100 -s infillOverlap=15 -s inset0Speed=60 -s coolHeadLift=0 -s extrusionWidth=350 -s upSkinCount=5 -s initialLayerSpeed=30 -s minimalLayerTime=15 -s infillSpeed=100 -s supportExtruder=-1 -s fanSpeedMax=0 -s supportType=1 -s enableCombing=1 -s fanSpeedMin=0 -s supportZDistance=150 -s supportEverywhere=0 -s filamentDiameter=2850 -s initialLayerThickness=300 -s supportAngle=-1 -s fanFullOnLayerNr=2 -s extruderOffset[1].X=0 -s extruderOffset[1].Y=21600 -s layerThickness=200 -s endCode=M400
+M104 S0                                        ; Hotend off
+M140 S0                                        ;heated bed heater off (if you have it)
+M107                                             ; fans off
+G91                                                ;relative positioning
+G1 E-1 F300                                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure
+G1 Z+0.5 E-5 X-20 Y-20 F3000    ;move Z up a bit and retract filament even more
+M84                                                 ;steppers off
+G90                                                 ;absolute positioning
+;CURA_PROFILE_STRING:eNrtWktv20YQvhJGf8QeEzRWl6QUOxF4aFI7PcRFALuo4wuxIlfi1iSXWC4ly4b+e79dPkzZciA3Rp7SQdYOZ2bn8c1DsFK25CpMuJglOqADz1mwNA11IqLLnJdl4A7oyFFcKxZpIfOQ52yS8uBMVdwpZSriMLUabiUGh0NnKqAk5nkp9DIYObm8vk55WIprjjv8kVMokeuwLDiPA5fS5qx5VnDFdKXAdp/mbSL6m4jDjjjh8R21ZVUUUungL5lzp0iZnkqVhSxOeAn/anLDE8YVS0N+pVVln72ROnEWouChlguugmOWlrxHCOcyrTIeuCNHymv4mwiexg0bQsIyDpNigb8a4t7gcHSfbLy8R/Q3EYd94jSVCxPKAe1nq46wt5ZBlskq10jsGtW62j56uf4sE3mIw5ynd6UimU1EPqvhsC4hsrXYwTCvz5HIAuZPpNYy64PHdyyeaLgQsU7CKdilCly4ICf/8gigEfml0ebIOVcpK6zlICDotY0trA5GrfoaoTXZp47ILTzrszmWXNPm+LI5XzXnQ+pEUqY2BA3QRZ3hKWuLoc1weSmAmVTkHHGxcWxIM1YEPiyuT21sUp7PdAJVxhmjbVrBqqYSBy99S2uN7D6HGbsKekZNQQO2YVJDTDhDTYqpbq2yRaoR7l7N1oGpKTYYTTCNYy349bLgwXt4U3Ykls9Q+8NbHitbX39LvFoCoqVmeWSq/aCjX/fJhr8QiqWmJzSWiqxAl8hk3FImSmT9gHoAN5sihEzNRB6MBs3ZspQFiwwW/ZY6YSXvQQuNp0c3IhZipsPVdPQLrgC4dSHv4O7TW1E6GNYPmVAmyeD2akJZNbwGM2XgIcpXwLxSAoAJq9wWomm0CHLI2kQ8zDLpukifB37IgufhROhyEwPKz/TgOYKjhY4SE56arUgrRBBhRS3Mgra2Im6cDK+CffcOaQnSL0ie0oNZZBI0Pk1FxGPC9GtyE7Plyrxrjj+mQFZ74zesFBFBKWncWr4m700kSA1viKS9ubMi/8BR8NysD58VOQa+QO6PE6j+YFo7MffgWdP860uPm3ZIEJq4FqzbY93ZVlmPtKjvnvWkIlnqvpQ5Q+uJ+4qS05uNE2VFxn/naINWXkvC4pgsZaWIXOQEvKTHSwxyjDr6qlO3rap7at55LmleY4wDhWDPWVrxcu8drG2fsAkKvtKcFBLBA6SQjL2TQ69jQIKI7dIxsmMubQVMGe7B1IOO02SfLIROiE44QUcicjqFHYfknJKP1NiBNkLOf/toFKE5EZ7HJTpPaZkuaGOsYbq4z+KSCxcVTY5v+n181QiYK9tpTWITEXeUZfDVI0edu7ev8TVX0go1zsWk7rfmnmOP0ntS44aR+FkGx4hprASmRZePv4SwGRO5vWrdmb0Tj/rk3IXCjx5FTHzE1TxBTjMUMbBdaWKRgUSRDEXAZpzInLx/+wcpI8V5jqS4B+SEx+Ls9wvUH1lIdTkYDByEsinOkyGlJndDcrrB7M2vMflTolvENqkn7pA+RhZDR8MJg3f7URkt5JmYGgCTBBEgQj/vw2lbowCzssbZK5c88jVWHIhB+1tDP7JytI/M+JRupcKuLDXk2z7BCDouvAUYTTVObbIMR73ovjDgxt0cg4aUMuMGTxbACglFBVuw/0oHI1gyIuf7HurHvBmbaL9IqqK5iyExrSmdGXzOc9Qp9J0cDsmjo1NqXqCntOGlj9ewsbuM0dkkbDRDB0CerRzbObzd4HiCwTH8/MFRz58zd5Mm73+pol93mn3rM+rsgcY1Pl2YpczcYiQ9lHg7iT9nrrl081xz6ZMONnvX/s3mr5CrvTO6ldNToUr9Pbl9Z55vPa8/NDzNoO664RGy/u5ts2sNbS1tjty429JuJ2wj4z5S5uHZvu0g33IYf9YA/sKjd2NFbz+Bey3mk0491H5ewFprqPn+TgSGMoDV2L5gy09O+O0n+aMmtr+b2LuJ/XNObO9nnNi7NWW3ptxZU/yvuaYYGW+32uxWm6dfbYa71eabWm28p1ttdlvSF9uS/K1m5xBG/0ALw3arof9jOb1bDXer4Z3VcPi9rYZGxt+tk7t18mnXyebHLf3fRnTE2//I1r/NWWOylB6H4pixER9E5TxwkIS6zRw1uOwW1rr5TLheoDKt01GllA1xC2GTAJtoUDrqC7JIINBVul0msirVoki7dqHKwd74LEFQzW0muFhvLMotiozSs2f5cwcx0d+SfWxqCrA17z+fKLZn
+ -s minimalExtrusionBeforeRetraction=20 -s retractionMinimalDistance=1500 -s skirtMinLength=150000 -s objectSink=0 -s retractionAmount=1500 -s skirtLineCount=1 -s startCode=;Sliced at: Tue 25-11-2014 10:15:17
+;Basic settings: Layer height: 0.2 Walls: 1.05 Fill: 5
+;Print time: #P_TIME#
+;Filament used: #F_AMNT#m #F_WGHT#g
+;Filament cost: #F_COST#
+;M190 S0 ;Uncomment to add your own bed temperature line
+;M109 S0 ;Uncomment to add your own temperature line
+G21        ;metric values
+G90        ;absolute positioning
+M82        ;set extruder to absolute mode
+M107       ;start with the fan off
+G28 X0 Y0  ;move X/Y to min endstops
+G28 Z0     ;move Z to min endstops
+G1 Z15.0 F10500 ;move the platform down 15mm
+G92 E0                  ;zero the extruded length
+G1 F200 E0              ;extrude 3mm of feed stock
+G92 E0                  ;zero the extruded length again
+G1 F10500
+M203 X192 Y208 Z3 ;speed limits
+;Put printing message on LCD screen
+M117 MediTAZ at work...
+ -s skirtDistance=3000 -s extruderOffset[2].Y=0 -s extruderOffset[2].X=0 -s printSpeed=100 -s fixHorrible=1 -s layer0extrusionWidth=437 -s moveSpeed=175 -s supportLineDistance=2333 -s retractionAmountExtruderSwitch=16500 -s sparseInfillLineDistance=7000 -s insetCount=3 -s downSkinCount=5 -s multiVolumeOverlap=150 -g 49675 -s posx=149000 -s posy=137500 $
+Cura_SteamEngine version DEV
+Copyright (C) 2014 David Braam
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <http://www.gnu.org/licenses/>.
+Default config 'default.cfg' not used
+Reading mesh from socket with 160230 vertexes
+Loaded from disk in 0.033s
+Analyzing and optimizing model...
+Face counts: 53410 -> 53168 99.5%
+Vertex counts: 160230 -> 26580 16.6%
+Size: 94.770000 108.806000 130.007000
+vMin: 101.615000 83.097000 0.000000
+vMax: 196.385000 191.903000 130.007000
+vMin: -47.385000 -54.403000 0.000000
+vMax: 47.385000 54.403000 130.007000
+Matrix: 1.000000 0.000000 0.000000
+Matrix: 0.000000 1.000000 0.000000
+Matrix: 0.000000 0.000000 1.000000
+Optimize model 0.100s
+Slicing model...
+Layer count: 650
+Sliced model in 0.251s
+Generating support map...
+Generating layer parts...
+Generated layer parts in 0.079s
+Generated inset in 1.273s
+Running: /usr/share/cura/CuraEngine -v -p -s initialSpeedupLayers=4 -s minimalFeedrate=10 -s preSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added before the T(n)
+ -s supportXYDistance=700 -s insetXSpeed=50 -s retractionZHop=0 -s extruderOffset[3].X=0 -s extruderOffset[3].Y=0 -s postSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added after the T(n)
+ -s retractionSpeed=25 -s filamentFlow=100 -s infillOverlap=15 -s inset0Speed=40 -s coolHeadLift=0 -s extrusionWidth=350 -s upSkinCount=7 -s initialLayerSpeed=30 -s minimalLayerTime=15 -s infillSpeed=60 -s supportExtruder=-1 -s fanSpeedMax=100 -s supportType=1 -s enableCombing=1 -s fanSpeedMin=100 -s supportZDistance=350 -s supportEverywhere=0 -s filamentDiameter=2850 -s initialLayerThickness=300 -s supportAngle=-1 -s fanFullOnLayerNr=1 -s extruderOffset[1].X=0 -s extruderOffset[1].Y=21600 -s layerThickness=140 -s endCode=M400
+M104 S0                                        ; Hotend off
+M140 S0                                        ;heated bed heater off (if you have it)
+M107                                             ; fans off
+G91                                                ;relative positioning
+G1 E-1 F300                                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure
+G1 Z+0.5 E-5 X-20 Y-20 F3000    ;move Z up a bit and retract filament even more
+M84                                                 ;steppers off
+G90                                                 ;absolute positioning
+;CURA_PROFILE_STRING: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
+ -s minimalExtrusionBeforeRetraction=20 -s retractionMinimalDistance=1500 -s skirtMinLength=150000 -s objectSink=0 -s retractionAmount=1500 -s skirtLineCount=1 -s startCode=;Sliced at: Tue 25-11-2014 10:15:37
+;Basic settings: Layer height: 0.14 Walls: 1.05 Fill: 20
+;Print time: #P_TIME#
+;Filament used: #F_AMNT#m #F_WGHT#g
+;Filament cost: #F_COST#
+;M190 S0 ;Uncomment to add your own bed temperature line
+;M109 S0 ;Uncomment to add your own temperature line
+G21        ;metric values
+G90        ;absolute positioning
+M82        ;set extruder to absolute mode
+M107       ;start with the fan off
+G28 X0 Y0  ;move X/Y to min endstops
+G28 Z0     ;move Z to min endstops
+G1 Z15.0 F10500 ;move the platform down 15mm
+G92 E0                  ;zero the extruded length
+G1 F200 E0              ;extrude 3mm of feed stock
+G92 E0                  ;zero the extruded length again
+G1 F10500
+M203 X192 Y208 Z3 ;speed limits
+;Put printing message on LCD screen
+M117 FineTAZ at work...
+ -s skirtDistance=3000 -s extruderOffset[2].Y=0 -s extruderOffset[2].X=0 -s printSpeed=60 -s fixHorrible=1 -s layer0extrusionWidth=437 -s moveSpeed=175 -s supportLineDistance=2333 -s retractionAmountExtruderSwitch=16500 -s sparseInfillLineDistance=1750 -s insetCount=3 -s downSkinCount=7 -s multiVolumeOverlap=150 -g 49675 -s posx=149000 -s posy=137500 $
+Cura_SteamEngine version DEV
+Copyright (C) 2014 David Braam
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <http://www.gnu.org/licenses/>.
+Default config 'default.cfg' not used
+Reading mesh from socket with 160230 vertexes
+Loaded from disk in 0.030s
+Analyzing and optimizing model...
+Face counts: 53410 -> 53168 99.5%
+Vertex counts: 160230 -> 26580 16.6%
+Size: 94.770000 108.806000 130.007000
+vMin: 101.615000 83.097000 0.000000
+vMax: 196.385000 191.903000 130.007000
+vMin: -47.385000 -54.403000 0.000000
+vMax: 47.385000 54.403000 130.007000
+Matrix: 1.000000 0.000000 0.000000
+Matrix: 0.000000 1.000000 0.000000
+Matrix: 0.000000 0.000000 1.000000
+Optimize model 0.102s
+Slicing model...
+Layer count: 927
+Sliced model in 0.357s
+Generating support map...
+Generating layer parts...
+Generated layer parts in 0.111s
+Running: /usr/share/cura/CuraEngine -v -p -s initialSpeedupLayers=4 -s minimalFeedrate=10 -s preSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added before the T(n)
+ -s supportXYDistance=700 -s insetXSpeed=50 -s retractionZHop=0 -s extruderOffset[3].X=0 -s extruderOffset[3].Y=0 -s postSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added after the T(n)
+ -s retractionSpeed=25 -s filamentFlow=100 -s infillOverlap=15 -s inset0Speed=40 -s coolHeadLift=0 -s extrusionWidth=350 -s upSkinCount=5 -s initialLayerSpeed=30 -s minimalLayerTime=15 -s infillSpeed=60 -s supportExtruder=-1 -s fanSpeedMax=100 -s supportType=1 -s enableCombing=1 -s fanSpeedMin=100 -s supportZDistance=350 -s supportEverywhere=0 -s filamentDiameter=2850 -s initialLayerThickness=300 -s supportAngle=-1 -s fanFullOnLayerNr=1 -s extruderOffset[1].X=0 -s extruderOffset[1].Y=21600 -s layerThickness=200 -s endCode=M400
+M104 S0                                        ; Hotend off
+M140 S0                                        ;heated bed heater off (if you have it)
+M107                                             ; fans off
+G91                                                ;relative positioning
+G1 E-1 F300                                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure
+G1 Z+0.5 E-5 X-20 Y-20 F3000    ;move Z up a bit and retract filament even more
+M84                                                 ;steppers off
+G90                                                 ;absolute positioning
+;CURA_PROFILE_STRING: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
+ -s minimalExtrusionBeforeRetraction=20 -s retractionMinimalDistance=1500 -s skirtMinLength=150000 -s objectSink=0 -s retractionAmount=1500 -s skirtLineCount=1 -s startCode=;Sliced at: Tue 25-11-2014 10:15:40
+;Basic settings: Layer height: 0.2 Walls: 1.05 Fill: 20
+;Print time: #P_TIME#
+;Filament used: #F_AMNT#m #F_WGHT#g
+;Filament cost: #F_COST#
+;M190 S0 ;Uncomment to add your own bed temperature line
+;M109 S0 ;Uncomment to add your own temperature line
+G21        ;metric values
+G90        ;absolute positioning
+M82        ;set extruder to absolute mode
+M107       ;start with the fan off
+G28 X0 Y0  ;move X/Y to min endstops
+G28 Z0     ;move Z to min endstops
+G1 Z15.0 F10500 ;move the platform down 15mm
+G92 E0                  ;zero the extruded length
+G1 F200 E0              ;extrude 3mm of feed stock
+G92 E0                  ;zero the extruded length again
+G1 F10500
+M203 X192 Y208 Z3 ;speed limits
+;Put printing message on LCD screen
+M117 FineTAZ at work...
+ -s skirtDistance=3000 -s extruderOffset[2].Y=0 -s extruderOffset[2].X=0 -s printSpeed=60 -s fixHorrible=1 -s layer0extrusionWidth=437 -s moveSpeed=175 -s supportLineDistance=2333 -s retractionAmountExtruderSwitch=16500 -s sparseInfillLineDistance=1750 -s insetCount=3 -s downSkinCount=5 -s multiVolumeOverlap=150 -g 49675 -s posx=149000 -s posy=137500 $
+Cura_SteamEngine version DEV
+Copyright (C) 2014 David Braam
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <http://www.gnu.org/licenses/>.
+Default config 'default.cfg' not used
+Reading mesh from socket with 160230 vertexes
+Loaded from disk in 0.030s
+Analyzing and optimizing model...
+Face counts: 53410 -> 53168 99.5%
+Vertex counts: 160230 -> 26580 16.6%
+Size: 94.770000 108.806000 130.007000
+vMin: 101.615000 83.097000 0.000000
+vMax: 196.385000 191.903000 130.007000
+vMin: -47.385000 -54.403000 0.000000
+vMax: 47.385000 54.403000 130.007000
+Matrix: 1.000000 0.000000 0.000000
+Matrix: 0.000000 1.000000 0.000000
+Matrix: 0.000000 0.000000 1.000000
+Optimize model 0.114s
+Slicing model...
+Layer count: 650
+Sliced model in 0.261s
+Generating support map...
+Generating layer parts...
+Generated layer parts in 0.079s
+Generated inset in 1.267s
+Running: /usr/share/cura/CuraEngine -v -p -s initialSpeedupLayers=4 -s minimalFeedrate=10 -s preSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added before the T(n)
+ -s supportXYDistance=700 -s insetXSpeed=50 -s retractionZHop=0 -s extruderOffset[3].X=0 -s extruderOffset[3].Y=0 -s postSwitchExtruderCode=;Switch between the current extruder and the next extruder, when printing with multiple extruders.
+;This code is added after the T(n)
+ -s retractionSpeed=25 -s filamentFlow=100 -s infillOverlap=15 -s inset0Speed=40 -s coolHeadLift=0 -s extrusionWidth=350 -s upSkinCount=5 -s initialLayerSpeed=30 -s minimalLayerTime=15 -s infillSpeed=60 -s supportExtruder=-1 -s fanSpeedMax=100 -s supportType=1 -s enableCombing=1 -s fanSpeedMin=100 -s supportZDistance=350 -s supportEverywhere=0 -s filamentDiameter=2850 -s initialLayerThickness=300 -s supportAngle=-1 -s fanFullOnLayerNr=1 -s extruderOffset[1].X=0 -s extruderOffset[1].Y=21600 -s layerThickness=200 -s endCode=M400
+M104 S0                                        ; Hotend off
+M140 S0                                        ;heated bed heater off (if you have it)
+M107                                             ; fans off
+G91                                                ;relative positioning
+G1 E-1 F300                                  ;retract the filament a bit before lifting the nozzle, to release some of the pressure
+G1 Z+0.5 E-5 X-20 Y-20 F3000    ;move Z up a bit and retract filament even more
+M84                                                 ;steppers off
+G90                                                 ;absolute positioning
+;CURA_PROFILE_STRING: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
+ -s minimalExtrusionBeforeRetraction=20 -s retractionMinimalDistance=1500 -s skirtMinLength=150000 -s objectSink=0 -s retractionAmount=1500 -s skirtLineCount=1 -s startCode=;Sliced at: Tue 25-11-2014 10:15:59
+;Basic settings: Layer height: 0.2 Walls: 1.05 Fill: 5
+;Print time: #P_TIME#
+;Filament used: #F_AMNT#m #F_WGHT#g
+;Filament cost: #F_COST#
+;M190 S0 ;Uncomment to add your own bed temperature line
+;M109 S0 ;Uncomment to add your own temperature line
+G21        ;metric values
+G90        ;absolute positioning
+M82        ;set extruder to absolute mode
+M107       ;start with the fan off
+G28 X0 Y0  ;move X/Y to min endstops
+G28 Z0     ;move Z to min endstops
+G1 Z15.0 F10500 ;move the platform down 15mm
+G92 E0                  ;zero the extruded length
+G1 F200 E0              ;extrude 3mm of feed stock
+G92 E0                  ;zero the extruded length again
+G1 F10500
+M203 X192 Y208 Z3 ;speed limits
+;Put printing message on LCD screen
+M117 FineTAZ at work...
+ -s skirtDistance=3000 -s extruderOffset[2].Y=0 -s extruderOffset[2].X=0 -s printSpeed=60 -s fixHorrible=1 -s layer0extrusionWidth=437 -s moveSpeed=175 -s supportLineDistance=2333 -s retractionAmountExtruderSwitch=16500 -s sparseInfillLineDistance=7000 -s insetCount=3 -s downSkinCount=5 -s multiVolumeOverlap=150 -g 49675 -s posx=149000 -s posy=137500 $
+Cura_SteamEngine version DEV
+Copyright (C) 2014 David Braam
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+alonException in thread Thread-34:
+Traceback (most recent call last):
+  File "/usr/lib/python2.7/threading.py", line 552, in __bootstrap_inner
+    self.run()
+  File "/usr/lib/python2.7/threading.py", line 505, in run
+    self.__target(*self.__args, **self.__kwargs)
+  File "/usr/share/cura/Cura/gui/sceneView.py", line 343, in _saveGCode
+    self._engine.getResult().submitInfoOnline()
+AttributeError: 'EngineResult' object has no attribute 'submitInfoOnline'
+
+
+** (xfdesktop:2961): CRITICAL **: xfdesktop_volume_icon_changed: assertion `XFDESKTOP_IS_VOLUME_ICON(volume_icon)' failed
+
+** (xfdesktop:2961): CRITICAL **: xfdesktop_volume_icon_changed: assertion `XFDESKTOP_IS_VOLUME_ICON(volume_icon)' failed
+[3555:3574:1125/115506:ERROR:native_backend_gnome_x.cc(536)] Keyring save failed: 
