@@ -1,0 +1,14 @@
+#!/bin/bash
+
+set -x
+
+OCTOSCRIPT=/usr/local/bin/octoscript
+
+qiv --readonly --no_statusbar  --fullscreen --cycle ~/Pictures/remove_part.png
+
+$OCTOSCRIPT home xy
+# Ideally, Z MAX here
+$OCTOSCRIPT jog 150 150 0
+
+sleep 3
+

@@ -1,0 +1,18 @@
+* /home/aleph/schematics/RC/noname.cir
+
+* EESchema Netlist Version 1.1 (Spice format) creation date: Mon 14 Mar 2016 03:37:46 PM MDT
+
+* To exclude a component from the Spice Netlist add [Spice_Netlist_Enabled] user FIELD set to: N
+* To reorder the component spice node sequence add [Spice_Node_Sequence] user FIELD and define sequence: 2,1,0
+* Analysis Command
+.TRAN 1ns 5ms
+* Output
+.PRINT TRAN FORMAT=CSV V(/vin) V(/vout)
+.endc
+
+* Sheet Name: /
+C1  /vout 0 30n		
+R1  /vin /vout 10k		
+VIN1  /vin 0 SIN(0V 10V 1kHz)		
+
+.end

@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="990"
+   height="765"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.3.1 r9886"
+   sodipodi:docname="UI_flow_20140711.svg">
+  <defs
+     id="defs4">
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lend"
+       style="overflow:visible;">
+      <path
+         id="path4129"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1.0pt;"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.98994949"
+     inkscape:cx="398.27507"
+     inkscape:cy="404.99517"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:window-width="1920"
+     inkscape:window-height="996"
+     inkscape:window-x="0"
+     inkscape:window-y="62"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-287.36218)">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.72690099;stroke-opacity:1"
+       id="rect2995"
+       width="106.33912"
+       height="44.71981"
+       x="393.78741"
+       y="350.71277" />
+    <text
+       xml:space="preserve"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="417.39114"
+       y="375.27573"
+       id="text2997"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan2999"
+         x="417.39114"
+         y="375.27573"
+         style="font-size:12px">boot/logo</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3011"
+       width="125.25892"
+       height="52.527931"
+       x="86.675171"
+       y="485.52448" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="103.84776"
+       y="499.66656"
+       id="text3013"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3015"
+         x="103.84776"
+         y="499.66656">select filament</tspan><tspan
+         sodipodi:role="line"
+         x="103.84776"
+         y="514.66656"
+         id="tspan4799">(auto-purge, </tspan><tspan
+         sodipodi:role="line"
+         x="103.84776"
+         y="529.66656"
+         id="tspan4801">remember last)</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3011-5"
+       width="125.25892"
+       height="52.527931"
+       x="86.898529"
+       y="551.20465" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="109.12189"
+       y="574.43817"
+       id="text3013-6"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3015-5"
+         x="109.12189"
+         y="574.43817">select filament </tspan><tspan
+         sodipodi:role="line"
+         x="109.12189"
+         y="589.43817"
+         id="tspan3043">color</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3053"
+       width="149.50258"
+       height="63.63961"
+       x="75.705627"
+       y="619.89502" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="151.847"
+       y="654.24023"
+       id="text3055"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3057"
+         x="87.827469"
+         y="654.24023"
+         style="text-anchor:middle;text-align:center">select slicing settings</tspan><tspan
+         sodipodi:role="line"
+         x="87.827469"
+         y="669.24023"
+         id="tspan3158"
+         style="text-anchor:middle;text-align:center">(fast/fine)</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3053-5"
+       width="149.50258"
+       height="63.63961"
+       x="74.675171"
+       y="697.29358" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="86.797012"
+       y="731.63873"
+       id="text3055-2"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3057-3"
+         x="86.797012"
+         y="731.63873">Processing STL/gcode</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3083"
+       width="153.54318"
+       height="63.63961"
+       x="72.675171"
+       y="780.6311" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="122.15233"
+       y="815.98651"
+       id="text3085"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3087"
+         x="122.15233"
+         y="815.98651">Start Print</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.03394675;stroke-opacity:1"
+       id="rect3083-5"
+       width="164.14471"
+       height="63.63961"
+       x="67.685333"
+       y="858.91797" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="156.06598"
+       y="884.67688"
+       id="text3113"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3115"
+         x="156.06598"
+         y="884.67688"
+         style="text-align:center;text-anchor:middle">Printing</tspan><tspan
+         sodipodi:role="line"
+         x="156.06598"
+         y="899.67688"
+         id="tspan3117"
+         style="text-align:center;text-anchor:middle">Show status/gcode viewer</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3119"
+       width="167.68532"
+       height="72.73098"
+       x="65.705627"
+       y="948.31647" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="123.16248"
+       y="970.53986"
+       id="text3121"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3123"
+         x="123.16248"
+         y="970.53986">Done</tspan><tspan
+         sodipodi:role="line"
+         x="123.16248"
+         y="985.53986"
+         id="tspan3125">-Cooling</tspan><tspan
+         sodipodi:role="line"
+         x="123.16248"
+         y="1000.5399"
+         id="tspan3127">-Remove Part</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="134.29448"
+       y="634.03717"
+       id="text3139"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3141"
+         x="134.29448"
+         y="634.03717">(if stl)</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.07201087;stroke-opacity:1"
+       id="rect3003"
+       width="150.9137"
+       height="53.538086"
+       x="73.644707"
+       y="421.59598" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="77.685303"
+       y="438.17715"
+       id="text3005"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3007"
+         x="77.685303"
+         y="438.17715">load file</tspan><tspan
+         sodipodi:role="line"
+         x="77.685303"
+         y="453.17715"
+         id="tspan3009">(stl/gcode)</tspan><tspan
+         sodipodi:role="line"
+         x="77.685303"
+         y="468.17715"
+         id="tspan3049">list of files on USB drive</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3129"
+       width="133.34013"
+       height="60.609154"
+       x="243.41124"
+       y="519.54474" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;text-align:center;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="308.34305"
+       y="540.16193"
+       id="text3131"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3133"
+         x="308.34305"
+         y="540.16193">Help</tspan><tspan
+         sodipodi:role="line"
+         x="310.2532"
+         y="555.16193"
+         id="tspan3135">Videos &amp; </tspan><tspan
+         sodipodi:role="line"
+         x="308.34305"
+         y="570.16193"
+         id="tspan3137">Support Contact Info</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3143"
+       width="146.47212"
+       height="68.690376"
+       x="367.65997"
+       y="597.32648" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="410.08646"
+       y="619.96399"
+       id="text3145"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3147"
+         x="410.08646"
+         y="619.96399">Advanced</tspan><tspan
+         sodipodi:role="line"
+         x="410.08646"
+         y="634.96399"
+         id="tspan3149" /><tspan
+         sodipodi:role="line"
+         x="410.08646"
+         y="649.96399"
+         id="tspan3151">Octoprint</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1;stroke-opacity:1"
+       id="rect3153"
+       width="151.52289"
+       height="69.700523"
+       x="490.93414"
+       y="495.30109" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="539.42151"
+       y="508.92847"
+       id="text3155"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3157"
+         x="539.42151"
+         y="508.92847">Settings</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="494.97479"
+       y="524.92847"
+       id="text3159"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3161"
+         x="494.97479"
+         y="524.92847">Network, Sys Info, </tspan><tspan
+         sodipodi:role="line"
+         x="494.97479"
+         y="539.92847"
+         id="tspan3163">Filaments, Date/time, </tspan><tspan
+         sodipodi:role="line"
+         x="494.97479"
+         y="554.92847"
+         id="tspan3165">updates, factory reset</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;display:inline"
+       d="m 393.78741,374.96178 -168.82798,5.99843"
+       id="path3271"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3003-6"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 429.64401,395.43258 -96.0983,124.11216"
+       id="path3273"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3129"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 446.43291,395.43258 441.701,597.32648"
+       id="path3275"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3143"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 464.00158,395.43258 76.1282,99.86851"
+       id="path3281"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3153"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.18727,475.13406 0.0333,10.39042"
+       id="path3283"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3003"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3011"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.39395,538.05241 0.0447,13.15224"
+       id="path3285"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3011"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3011-5"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.85659,603.73258 0.20221,16.16244"
+       id="path3287"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3011-5"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3053"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 150.03328,683.53463 -0.18318,13.75895"
+       id="path3289"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3053"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3053-5"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.43421,760.93319 0.005,19.69791"
+       id="path3291"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3053-5"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3083"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.57314,844.27071 0.0582,14.64726"
+       id="path3293"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3083"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3083-5"
+       inkscape:connection-end-point="d4" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.68676,922.55758 -0.0574,25.75889"
+       id="path3295"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3083-5"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3119"
+       inkscape:connection-end-point="d4" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="386.88843"
+       y="321.01175"
+       id="text3297"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3299"
+         x="386.88843"
+         y="321.01175">Easy TAZ Mini UI Flow - 2014-07-11</tspan><tspan
+         sodipodi:role="line"
+         x="386.88843"
+         y="336.01175"
+         id="tspan4803" /></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.72690099;stroke-opacity:1"
+       id="rect2995-0"
+       width="106.33912"
+       height="44.71981"
+       x="746.87122"
+       y="351.17975" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:1, 2;stroke-dashoffset:0;display:inline"
+       d="m 500.12653,85.780815 246.74469,0.326338"
+       id="path3067"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-end="#rect2995-0"
+       inkscape:connection-end-point="d4"
+       transform="translate(0,287.36218)"
+       inkscape:connection-start="#rect2995"
+       inkscape:connection-start-point="d4" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="777.81744"
+       y="375.55997"
+       id="text3069"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3071"
+         x="777.81744"
+         y="375.55997">first boot</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.72690099;stroke-opacity:1"
+       id="rect2995-0-3"
+       width="106.33912"
+       height="44.71981"
+       x="745.86108"
+       y="425.93106" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="753.57379"
+       y="450.31125"
+       id="text3093"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3095"
+         x="753.57379"
+         y="450.31125">welcome video</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.72690099;stroke-opacity:1"
+       id="rect2995-0-3-2"
+       width="106.33912"
+       height="44.71981"
+       x="746.87122"
+       y="490.58078" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="763.67529"
+       y="516.98132"
+       id="text3093-3"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3095-3"
+         x="763.67529"
+         y="516.98132">diagnostics</tspan><tspan
+         sodipodi:role="line"
+         x="763.67529"
+         y="531.98132"
+         id="tspan3124" /></text>
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.72690099;stroke-opacity:1"
+       id="rect2995-0-3-2-5"
+       width="106.33912"
+       height="44.71981"
+       x="747.88141"
+       y="558.26105" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="763.67535"
+       y="577.59052"
+       id="text3093-3-7"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3095-3-3"
+         x="763.67535"
+         y="577.59052">print</tspan><tspan
+         sodipodi:role="line"
+         x="763.67535"
+         y="592.59052"
+         id="tspan3170">moustache</tspan><tspan
+         sodipodi:role="line"
+         x="763.67535"
+         y="607.59052"
+         id="tspan3124-9" /></text>
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot3162"
+       style="fill:black;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt;fill-opacity:1;font-family:Sans;font-style:normal;font-weight:normal;font-size:12px;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr"><flowRegion
+         id="flowRegion3164"><rect
+           id="rect3166"
+           width="109.09647"
+           height="23.233509"
+           x="50.507626"
+           y="354.87805" /></flowRegion><flowPara
+         id="flowPara3168"></flowPara></flowRoot>    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="M 762.90318,270.89887 485.10476,108.0704"
+       id="path4572"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995-0-3-2-5"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect2995"
+       inkscape:connection-end-point="d4"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 799.73862,108.53738 -0.40582,30.0315"
+       id="path4574"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995-0"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect2995-0-3"
+       inkscape:connection-end-point="d4"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 799.38001,183.28869 0.3114,19.92991"
+       id="path4576"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995-0-3"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect2995-0-3-2"
+       inkscape:connection-end-point="d4"
+       transform="translate(0,287.36218)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 800.37452,247.93841 0.34271,22.96046"
+       id="path4578"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect2995-0-3-2"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect2995-0-3-2-5"
+       inkscape:connection-end-point="d4"
+       transform="translate(0,287.36218)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.07201087;stroke-opacity:1"
+       id="rect3003-6"
+       width="150.9137"
+       height="53.538086"
+       x="74.045738"
+       y="356.87213" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="107.38075"
+       y="390.62592"
+       id="text3005-6"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         x="107.38075"
+         y="390.62592"
+         id="tspan3049-6">clean nozzle</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 149.33672,123.04804 -0.0693,11.18576"
+       id="path4824"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0"
+       inkscape:connection-start="#rect3003-6"
+       inkscape:connection-start-point="d4"
+       inkscape:connection-end="#rect3003"
+       inkscape:connection-end-point="d4"
+       transform="translate(0,287.36218)" />
+  </g>
+</svg>

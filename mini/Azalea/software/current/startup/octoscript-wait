@@ -1,0 +1,33 @@
+#!/bin/bash
+
+# Wait until octoprint is connected and Operational
+
+set -x
+
+OCTOSCRIPT=/usr/local/bin/octoscript
+
+STATE=`$OCTOSCRIPT operation`
+i=0
+while [[ -z $STATE ]] ; do echo -e "\nOctoprint isn't running" ;
+  let i=$i+1
+    if [ $i -gt 30 ]
+      then echo -e "\nStill not running after 30 seconds, aborting..."
+      exit
+   fi
+  sleep 1
+  STATE=`$OCTOSCRIPT operation`
+done
+
+STATE=`$OCTOSCRIPT operation`
+i=0
+while [ $STATE != "Operational" ]
+do echo -e "\nOctoprint isn't operational" ;
+  let i=$i+1
+    if [ $i -gt 30 ]
+      then echo -e "\nStill not operational after 30 seconds, aborting..."
+      exit
+   fi
+  sleep 1
+  STATE=`$OCTOSCRIPT operation`
+done
+

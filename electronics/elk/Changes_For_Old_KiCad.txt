@@ -1,0 +1,7 @@
+(kicad_pcb (version 20160815) (host pcbnew "(2016-12-15 revision b13c7e4)-master")
+
+(diff_pair_gap 0.25)
+    (diff_pair_width 0.2)
+
+(diff_pair_gap 0.25)
+    (diff_pair_width 0.2)

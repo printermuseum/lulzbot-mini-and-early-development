@@ -1,0 +1,25 @@
+#!/bin/bash
+
+set -x
+
+OCTOSCRIPT=/usr/local/bin/octoscript
+
+qiv --readonly --no_statusbar  --fullscreen --cycle ~/Pictures/auto_level.png
+
+octoscript print autolev.gcode
+# Need to wait for print to end
+sleep 3
+STATE=`$OCTOSCRIPT operation`
+i=0
+  while [ $STATE == "Printing" ] ; do echo -e "\nStill printing..." ;
+  sleep 1
+  STATE=`$OCTOSCRIPT operation`
+done
+
+sleep 1
+
+octoscript jog 75 -75  0
+octoscript jog  0   0 20
+
+sleep 3
+

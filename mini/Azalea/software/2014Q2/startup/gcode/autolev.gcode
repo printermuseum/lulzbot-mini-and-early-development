@@ -1,0 +1,6 @@
+G28                            ; Home All Axes
+G29                            ; Autolevel Bed
+G1 Z30                         ; Z up to 30
+G1 X75 Y75 F11520              ; X & 7 to the middle
+M400 ; wait for everything to finish...
+G4 P0 ; wait for everything to finish...again...

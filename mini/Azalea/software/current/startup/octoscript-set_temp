@@ -1,0 +1,19 @@
+#!/bin/bash
+
+set -x
+
+OCTOSCRIPT=/usr/local/bin/octoscript
+
+qiv --readonly --no_statusbar  --fullscreen --cycle ~/Pictures/setting_temp.png
+
+octoscript print temp.gcode
+# Need to wait for print to end
+sleep 2
+STATE=`$OCTOSCRIPT operation`
+while [ $STATE == "Printing" ] ; do echo -e "\nStill printing..." ;
+  sleep 1
+  STATE=`$OCTOSCRIPT operation`
+done
+
+sleep 1
+

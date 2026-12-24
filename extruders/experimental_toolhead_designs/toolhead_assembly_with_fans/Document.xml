@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+ FreeCAD Document, see http://www.freecadweb.org for more information...
+-->
+<Document SchemaVersion="4" ProgramVersion="0.17R8682 (Git)" FileVersion="1">
+    <Properties Count="14">
+        <Property name="Comment" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="Company" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="CreatedBy" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="CreationDate" type="App::PropertyString">
+            <String value="2016-11-02T13:10:31-06:00"/>
+        </Property>
+        <Property name="Id" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="Label" type="App::PropertyString">
+            <String value="toolhead_assembly_with_fans"/>
+        </Property>
+        <Property name="LastModifiedBy" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="LastModifiedDate" type="App::PropertyString">
+            <String value="2016-11-03T09:20:35-06:00"/>
+        </Property>
+        <Property name="License" type="App::PropertyString">
+            <String value="All rights reserved"/>
+        </Property>
+        <Property name="LicenseURL" type="App::PropertyString">
+            <String value="http://en.wikipedia.org/wiki/All_rights_reserved"/>
+        </Property>
+        <Property name="Material" type="App::PropertyMap">
+            <Map count="0">
+            </Map>
+        </Property>
+        <Property name="Meta" type="App::PropertyMap">
+            <Map count="0">
+            </Map>
+        </Property>
+        <Property name="TipName" type="App::PropertyString">
+            <String value=""/>
+        </Property>
+        <Property name="Uid" type="App::PropertyUUID">
+            <Uuid value="7a83ae56-1ad8-43f8-97f0-452da53b0fbe"/>
+        </Property>
+    </Properties>
+    <Objects Count="11">
+        <Object type="Part::FeaturePython" name="toolhead_body_new_2_01" />
+        <Object type="Part::FeaturePython" name="_0mm_fan_01" />
+        <Object type="Part::FeaturePython" name="extruder_fan_shroud_01" />
+        <Object type="App::FeaturePython" name="circularEdgeConstraint02" />
+        <Object type="App::FeaturePython" name="circularEdgeConstraint03" />
+        <Object type="Part::FeaturePython" name="extruder___mount_plate_01" />
+        <Object type="Part::FeaturePython" name="_0mm_fan_01001" />
+        <Object type="App::FeaturePython" name="circularEdgeConstraint06" />
+        <Object type="Part::FeaturePython" name="extruder_fan_shroud_02" />
+        <Object type="App::FeaturePython" name="circularEdgeConstraint01" />
+        <Object type="Part::FeaturePython" name="muxedAssembly" />
+    </Objects>
+    <ObjectData Count="11">
+        <Object name="toolhead_body_new_2_01">
+            <Properties Count="9">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="toolhead_body_new_2_01"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="23.212765276432" Py="-13.000000000000" Pz="51.091555041144" Q0="0.000000000000" Q1="0.000000000000" Q2="0.000000000000" Q3="1.000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="importPart" class="Proxy_importPart"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape.brp"/>
+                </Property>
+                <Property name="fixedPosition" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="sourceFile" type="App::PropertyFile" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <String value="/home/aleph/shared-j/devel/lulzbot/extruders/experimental_toolhead_designs/toolhead_body_new_2.fcstd"/>
+                </Property>
+                <Property name="timeLastImport" type="App::PropertyFloat" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Float value="1478186331.000000000000"/>
+                </Property>
+                <Property name="updateColors" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="_0mm_fan_01">
+            <Properties Count="9">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="_0mm_fan_01"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="51.212765276432" Py="-33.500000000000" Pz="71.591555041144" Q0="0.000000000000" Q1="0.707106781187" Q2="-0.000000000000" Q3="0.707106781187"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="importPart" class="Proxy_importPart"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape1.brp"/>
+                </Property>
+                <Property name="fixedPosition" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="sourceFile" type="App::PropertyFile" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <String value="/home/aleph/shared-j/devel/lulzbot/extruders/experimental_toolhead_designs/toolhead_assembly/40mm_fan.fcstd"/>
+                </Property>
+                <Property name="timeLastImport" type="App::PropertyFloat" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Float value="1475176385.000000000000"/>
+                </Property>
+                <Property name="updateColors" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="extruder_fan_shroud_01">
+            <Properties Count="9">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="extruder_fan_shroud_01"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="28.191627502441" Py="43.000000000000" Pz="-52.932866650751" Q0="0.000000000000" Q1="0.000000000000" Q2="0.000000000000" Q3="1.000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="importPart" class="Proxy_importPart"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape2.brp"/>
+                </Property>
+                <Property name="fixedPosition" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="sourceFile" type="App::PropertyFile" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <String value="/home/aleph/shared-j/devel/lulzbot/extruders/experimental_toolhead_designs/extruder_fan_shroud.fcstd"/>
+                </Property>
+                <Property name="timeLastImport" type="App::PropertyFloat" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Float value="1478119766.000000000000"/>
+                </Property>
+                <Property name="updateColors" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="circularEdgeConstraint02">
+            <Properties Count="11">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="circularEdgeConstraint02"/>
+                </Property>
+                <Property name="Object1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="_0mm_fan_01"/>
+                </Property>
+                <Property name="Object2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="extruder_fan_shroud_01"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="assembly2lib" class="ConstraintObjectProxy"/>
+                </Property>
+                <Property name="SubElement1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge33"/>
+                </Property>
+                <Property name="SubElement2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge73"/>
+                </Property>
+                <Property name="Type" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="circularEdge"/>
+                </Property>
+                <Property name="directionConstraint" type="App::PropertyEnumeration" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Integer value="0" CustomEnum="true"/>
+                    <CustomEnumList count="2">
+                        <Enum value="aligned"/>
+                        <Enum value="opposed"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="lockRotation" type="App::PropertyBool" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="offset" type="App::PropertyDistance" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Float value="0.000000000000"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="circularEdgeConstraint03">
+            <Properties Count="11">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="circularEdgeConstraint03"/>
+                </Property>
+                <Property name="Object1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="_0mm_fan_01"/>
+                </Property>
+                <Property name="Object2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="toolhead_body_new_2_01"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="assembly2lib" class="ConstraintObjectProxy"/>
+                </Property>
+                <Property name="SubElement1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge34"/>
+                </Property>
+                <Property name="SubElement2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge207"/>
+                </Property>
+                <Property name="Type" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="circularEdge"/>
+                </Property>
+                <Property name="directionConstraint" type="App::PropertyEnumeration" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Integer value="0" CustomEnum="true"/>
+                    <CustomEnumList count="2">
+                        <Enum value="aligned"/>
+                        <Enum value="opposed"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="lockRotation" type="App::PropertyBool" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="offset" type="App::PropertyDistance" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Float value="0.000000000000"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="extruder___mount_plate_01">
+            <Properties Count="9">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="extruder___mount_plate_01"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="23.000000000000" Py="0.000000000000" Pz="60.000000000000" Q0="0.707106781187" Q1="0.000000000000" Q2="0.000000000000" Q3="0.707106781187"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="importPart" class="Proxy_importPart"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape3.brp"/>
+                </Property>
+                <Property name="fixedPosition" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+                <Property name="sourceFile" type="App::PropertyFile" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <String value="/home/aleph/shared-j/devel/lulzbot/extruders/experimental_toolhead_designs/extruder_&amp;_mount_plate.fcstd"/>
+                </Property>
+                <Property name="timeLastImport" type="App::PropertyFloat" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Float value="1478115462.000000000000"/>
+                </Property>
+                <Property name="updateColors" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="_0mm_fan_01001">
+            <Properties Count="9">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="_0mm_fan_01001"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="-14.787234723568" Py="-33.500000000000" Pz="71.591555041144" Q0="0.000000000000" Q1="0.707106781187" Q2="0.000000000000" Q3="0.707106781187"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="importPart" class="Proxy_importPart"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape4.brp"/>
+                </Property>
+                <Property name="fixedPosition" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="sourceFile" type="App::PropertyFile" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <String value="/home/aleph/shared-j/devel/lulzbot/extruders/experimental_toolhead_designs/toolhead_assembly/40mm_fan.fcstd"/>
+                </Property>
+                <Property name="timeLastImport" type="App::PropertyFloat" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Float value="1475176385.000000000000"/>
+                </Property>
+                <Property name="updateColors" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="circularEdgeConstraint06">
+            <Properties Count="11">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="circularEdgeConstraint06"/>
+                </Property>
+                <Property name="Object1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="extruder_fan_shroud_01"/>
+                </Property>
+                <Property name="Object2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="_0mm_fan_01"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="assembly2lib" class="ConstraintObjectProxy"/>
+                </Property>
+                <Property name="SubElement1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge74"/>
+                </Property>
+                <Property name="SubElement2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge12"/>
+                </Property>
+                <Property name="Type" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="circularEdge"/>
+                </Property>
+                <Property name="directionConstraint" type="App::PropertyEnumeration" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Integer value="0" CustomEnum="true"/>
+                    <CustomEnumList count="3">
+                        <Enum value="none"/>
+                        <Enum value="aligned"/>
+                        <Enum value="opposed"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="lockRotation" type="App::PropertyBool" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="offset" type="App::PropertyDistance" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Float value="0.000000000000"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="extruder_fan_shroud_02">
+            <Properties Count="9">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="extruder_fan_shroud_02"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="18.233903050423" Py="43.000000000000" Pz="195.615976733038" Q0="0.000000000000" Q1="-1.000000000000" Q2="0.000000000000" Q3="0.000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="importPart" class="Proxy_importPart"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape5.brp"/>
+                </Property>
+                <Property name="fixedPosition" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="sourceFile" type="App::PropertyFile" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <String value="/home/aleph/shared-j/devel/lulzbot/extruders/experimental_toolhead_designs/extruder_fan_shroud.fcstd"/>
+                </Property>
+                <Property name="timeLastImport" type="App::PropertyFloat" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Float value="1478119766.000000000000"/>
+                </Property>
+                <Property name="updateColors" type="App::PropertyBool" group="importPart" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="true"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="circularEdgeConstraint01">
+            <Properties Count="11">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="circularEdgeConstraint01"/>
+                </Property>
+                <Property name="Object1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="extruder_fan_shroud_02"/>
+                </Property>
+                <Property name="Object2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="_0mm_fan_01001"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="assembly2lib" class="ConstraintObjectProxy"/>
+                </Property>
+                <Property name="SubElement1" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge74"/>
+                </Property>
+                <Property name="SubElement2" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="Edge47"/>
+                </Property>
+                <Property name="Type" type="App::PropertyString" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <String value="circularEdge"/>
+                </Property>
+                <Property name="directionConstraint" type="App::PropertyEnumeration" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Integer value="1" CustomEnum="true"/>
+                    <CustomEnumList count="2">
+                        <Enum value="aligned"/>
+                        <Enum value="opposed"/>
+                    </CustomEnumList>
+                </Property>
+                <Property name="lockRotation" type="App::PropertyBool" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Bool value="false"/>
+                </Property>
+                <Property name="offset" type="App::PropertyDistance" group="ConstraintInfo" doc="" attr="0" ro="0" hide="0">
+                    <Float value="0.000000000000"/>
+                </Property>
+            </Properties>
+        </Object>
+        <Object name="muxedAssembly">
+            <Properties Count="6">
+                <Property name="ExpressionEngine" type="App::PropertyExpressionEngine">
+                    <ExpressionEngine count="0">
+                    </ExpressionEngine>
+                </Property>
+                <Property name="Label" type="App::PropertyString">
+                    <String value="muxedAssembly"/>
+                </Property>
+                <Property name="Placement" type="App::PropertyPlacement">
+                    <PropertyPlacement Px="0.000000000000" Py="0.000000000000" Pz="0.000000000000" Q0="0.000000000000" Q1="0.000000000000" Q2="0.000000000000" Q3="1.000000000000"/>
+                </Property>
+                <Property name="Proxy" type="App::PropertyPythonObject">
+                    <Python value="e30=" encoded="yes" module="muxAssembly" class="Proxy_muxAssemblyObj"/>
+                </Property>
+                <Property name="Shape" type="Part::PropertyPartShape">
+                    <Part file="PartShape6.brp"/>
+                </Property>
+                <Property name="type" type="App::PropertyString" group="" doc="" attr="0" ro="0" hide="0">
+                    <String value="muxedAssembly"/>
+                </Property>
+            </Properties>
+        </Object>
+    </ObjectData>
+</Document>

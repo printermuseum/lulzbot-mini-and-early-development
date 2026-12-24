@@ -1,0 +1,41 @@
+\select@language {english}
+\changetocdepth {1}
+\contentsline {chapter}{\emph {{Introduction}}\\ {HOLP}}{ix}{chapter*.1}
+\contentsline {section}{Free Software, Libre Innovation, Open Source Hardware}{x}{section*.2}
+\contentsline {chapter}{\chapternumberline {1}\emph {{Prusa Bootstrap}}\\ {Mars}}{11}{chapter.1}
+\contentsline {section}{\numberline {1.1}Prusa Mars P1}{12}{section.1.1}
+\contentsline {section}{\numberline {1.2}Prusa Mars P2}{12}{section.1.2}
+\contentsline {chapter}{\chapternumberline {2}\emph {{LulzBot Clonedel}}\\ {Repstrap}}{15}{chapter.2}
+\contentsline {section}{\numberline {2.1}LulzBot Clonedel Molds}{16}{section.2.1}
+\contentsline {section}{\numberline {2.2}LulzBot Clonedel Mars P4}{16}{section.2.2}
+\contentsline {section}{\numberline {2.3}LulzBot Clonedel Mars P5}{16}{section.2.3}
+\contentsline {section}{\numberline {2.4}LulzBot Clonedel Mars P6}{22}{section.2.4}
+\contentsline {section}{\numberline {2.5}LulzBot Clonedel Mars P7}{22}{section.2.5}
+\contentsline {section}{\numberline {2.6}LulzBot Clonedel Mars P8}{22}{section.2.6}
+\contentsline {section}{\numberline {2.7}LulzBot Clonedel Mars P9}{22}{section.2.7}
+\contentsline {section}{\numberline {2.8}LulzBot Clonedel Mars P10}{24}{section.2.8}
+\contentsline {section}{\numberline {2.9}LulzBot Clonedel Mars P11}{24}{section.2.9}
+\contentsline {section}{\numberline {2.10}LulzBot Clonedel Mars P12}{24}{section.2.10}
+\contentsline {section}{\numberline {2.11}LulzBot Clonedel Mars P13}{24}{section.2.11}
+\contentsline {section}{\numberline {2.12}LulzBot Clonedel Mars P14}{27}{section.2.12}
+\contentsline {chapter}{\chapternumberline {3}\emph {{LulzBot Prusa 1.0, 2.0}}\\ {Mustaches, Monocles, \& Other Sundry Items}}{29}{chapter.3}
+\contentsline {section}{\numberline {3.1}LulzBot Prusa 1.0}{30}{section.3.1}
+\contentsline {section}{\numberline {3.2}LulzBot Prusa 2.0}{30}{section.3.2}
+\contentsline {chapter}{\chapternumberline {4}\emph {{LulzBot AO-100, AO-101}}\\ {Print More}}{39}{chapter.4}
+\contentsline {section}{\numberline {4.1}LulzBot AO-100}{40}{section.4.1}
+\contentsline {section}{\numberline {4.2}LulzBot AO-101}{40}{section.4.2}
+\contentsline {chapter}{\chapternumberline {5}\emph {{LulzBot TAZ 1, 2, 3, 4, 5}}\\ {Print Big}}{47}{chapter.5}
+\contentsline {section}{\numberline {5.1}LulzBot TAZ 1.0}{48}{section.5.1}
+\contentsline {section}{\numberline {5.2}LulzBot TAZ 2.0}{48}{section.5.2}
+\contentsline {section}{\numberline {5.3}LulzBot TAZ 2.1}{48}{section.5.3}
+\contentsline {section}{\numberline {5.4}LulzBot TAZ 3.0}{53}{section.5.4}
+\contentsline {section}{\numberline {5.5}LulzBot TAZ 4.0}{53}{section.5.5}
+\contentsline {section}{\numberline {5.6}LulzBot TAZ 5.0}{53}{section.5.6}
+\contentsline {chapter}{\chapternumberline {6}\emph {{LulzBot Mini}}\\ {Get Easy}}{55}{chapter.6}
+\contentsline {section}{\numberline {6.1}LulzBot Mini}{56}{section.6.1}
+\contentsline {chapter}{\chapternumberline {7}\emph {{3D Printer Cluster}}\\ {Moar Means Moar}}{57}{chapter.7}
+\contentsline {section}{\numberline {7.1}LulzBot 3D Printer Cluster}{58}{section.7.1}
+\contentsline {chapter}{\chapternumberline {8}\emph {{Contact}}\\ {Phone, Email, Web, Location}}{63}{chapter.8}
+\contentsline {section}{\numberline {8.1}Support}{64}{section.8.1}
+\contentsline {section}{\numberline {8.2}Sales}{64}{section.8.2}
+\contentsline {section}{\numberline {8.3}Website}{64}{section.8.3}

@@ -1,0 +1,27 @@
+### Module positions - created on Tue Jul 17 10:22:38 2018 ###
+### Printed by Pcbnew version kicad 4.0.5+dfsg1-4
+## Unit = inches, Angle = deg.
+## Side : top
+# Ref     Val             Package                    PosX       PosY       Rot  Side
+C1        0.22uF          C_0603_HandSoldering     2.7000    -4.0500  180.0000  top
+D1        10.0 V ZENER    SMA_Handsoldering        2.6250    -3.5250    0.0000  top
+D2        D_Schottky_ALT  SOD-123                  3.7000    -4.1250  180.0000  top
+D3        D_Schottky_ALT  SOD-123                  3.2000    -4.1250  180.0000  top
+D4        LED_ALT         C_0603_HandSoldering     2.9400    -3.5700    0.0000  top
+D5        D_ALT           SMA_Handsoldering        2.9400    -3.3300   90.0000  top
+Q1        2N7002          SOT-23                   2.9000    -4.0000  270.0000  top
+R1        12.6k           R_0603_HandSoldering     2.4000    -3.8000  270.0000  top
+R2        10k             R_0603_HandSoldering     2.4750    -4.0000   90.0000  top
+R3        10k             R_0603_HandSoldering     2.5000    -3.8000  270.0000  top
+R4        100k            R_0603_HandSoldering     2.7000    -4.1500  180.0000  top
+R5        10k             R_0603_HandSoldering     2.7000    -3.7000    0.0000  top
+R6        10k             R_0603_HandSoldering     2.8500    -3.7500   90.0000  top
+R7        3.3k            R_0603_HandSoldering     2.9400    -3.7500  270.0000  top
+RV1       M2012C390       R_0805                   3.8091    -4.2323  180.0000  top
+RV2       M2012C390       R_0805                   3.5630    -4.2323  180.0000  top
+RV3       M2012C390       R_0805                   3.2972    -4.2323  180.0000  top
+RV4       M2012C390       R_0805                   3.0512    -4.2323  180.0000  top
+U1        LM397           SOT-23-5                 2.7000    -3.9000    0.0000  top
+FID1      Fiducial                                 2.2047    -4.0945    0.0000  top
+FID2      Fiducial                                 4.1732    -3.5433    0.0000  top
+## End
