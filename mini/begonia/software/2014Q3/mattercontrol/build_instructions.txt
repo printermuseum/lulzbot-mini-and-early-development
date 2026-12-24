@@ -1,0 +1,13 @@
+Dependencies
+============
+sudo apt-get install mono-xsp2 mono-xsp2-base
+
+git clone https://github.com/MatterHackers/MatterControl
+git clone https://github.com/MatterHackers/agg-sharp
+git clone https://github.com/MatterHackers/MatterControlPlugins
+git clone https://github.com/MatterHackers/MatterSlice
+
+Build
+=====
+gmcs MatterControlApplication.cs
+
